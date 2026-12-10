@@ -6,4 +6,4 @@ Five manually scored challenge pairs are in `judge_cases.csv`, outside the golde
 
 Record the served judge model, rubric version, original anonymous position, scores, evidence ID, rationale and raw output. Compare per-case absolute deviations from human scores, paired score changes when order is reversed and changes in applicability. Report individual disagreements and recheck the evidence with a human. Five challenge pairs are too few to establish judge reliability.
 
-The live judge was **NOT RUN**. The manual labels and status appear in `outputs/judge_calibration.csv`. The command in the README writes a separate live result when configured.
+The live judge pilot returned HTTP 429 `credit_balance_exhausted`. Calibration is **NOT RUN**. The manual labels and status appear in `outputs/judge_calibration.csv`. The command in the README writes a separate live result when configured.

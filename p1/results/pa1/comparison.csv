@@ -1,0 +1,4 @@
+variant,n,correct,accuracy,invalid,api_errors,origin
+zero_shot,50,30,0.600,14,0,keyword_heuristic_not_llm
+few_shot,50,30,0.600,14,0,keyword_heuristic_not_llm
+guided,50,30,0.600,14,0,keyword_heuristic_not_llm

@@ -1,6 +1,6 @@
 # P2 · Validated contract extraction
 
-The offline run processed all 25 canonical sections from five fictional contracts and returned 25 validated rows, all with status `ok` and one attempt. The deterministic provider copies metadata and uses regex for the first amount and percentage. A genuine model extraction, three-row API pilot and live accuracy audit remain pending because the environment had no `OPENAI_API_KEY`.
+The offline run processed all 25 canonical sections from five fictional contracts and returned 25 validated rows, all with status `ok` and one attempt. The deterministic provider copies metadata and uses regex for the first amount and percentage. A genuine model extraction, three-row API pilot and live accuracy audit remain pending because the configured project returned HTTP 429 `credit_balance_exhausted` during the live pilot.
 
 ## Validation and retry policy
 

@@ -1,0 +1,7 @@
+zero_shot: 50 rows, offline, results/pa1/zero_shot_predictions.csv
+few_shot: 50 rows, offline, results/pa1/few_shot_predictions.csv
+guided: 50 rows, offline, results/pa1/guided_predictions.csv
+{'variant': 'zero_shot', 'n': 50, 'correct': 30, 'accuracy': '0.600', 'invalid': 14, 'api_errors': 0, 'origin': 'keyword_heuristic_not_llm'}
+{'variant': 'few_shot', 'n': 50, 'correct': 30, 'accuracy': '0.600', 'invalid': 14, 'api_errors': 0, 'origin': 'keyword_heuristic_not_llm'}
+{'variant': 'guided', 'n': 50, 'correct': 30, 'accuracy': '0.600', 'invalid': 14, 'api_errors': 0, 'origin': 'keyword_heuristic_not_llm'}
+WARNING: Offline heuristic results are NOT LLM accuracy measurements.

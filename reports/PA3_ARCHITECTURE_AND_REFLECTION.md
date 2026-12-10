@@ -16,7 +16,7 @@ The offline retriever ranks set-based word overlap plus a supplier-name or contr
 
 ## Observed retrieval and failure analysis
 
-The lexical top three contained the expected source for **23 of 25 questions (92%)**. The comparison table preserves all 25 question and source IDs. Live embeddings, live generation and per-answer claim audits remain pending.
+The lexical top three contained the expected source for **23 of 25 questions (92%)**. The comparison table preserves all 25 question and source IDs. The configured project returned HTTP 429 `credit_balance_exhausted`. Live embeddings, live generation and per-answer claim audits remain pending.
 
 | Case | Expected source or answer | Evidence and analysis | Targeted improvement |
 |---|---|---|---|

@@ -1,0 +1,12 @@
+Task: assign ONE primary contractual topic.
+Allowed labels and operational boundaries:
+TERM = contract duration, renewal dates, expiry without early exit.
+FEES = invoices, payment amount, pricing and financial adjustments.
+SERVICE LEVEL = uptime, response/restore targets, availability service credits.
+SECURITY = data protection, cybersecurity controls, breach notification.
+TERMINATION = early exit rights, termination notice, cure periods for termination.
+When multiple topics appear, choose the main legally operative obligation.
+Return exactly ONE uppercase label from the list; do not reveal internal reasoning.
+
+Clause: {{CLAUSE}}
+Label:

@@ -1,0 +1,18 @@
+Classify the PRIMARY topic of the contractual clause as exactly one of:
+TERM, FEES, SERVICE LEVEL, SECURITY, TERMINATION.
+Return only that exact uppercase label.
+The following synthetic demonstrations are NOT from the evaluation dataset:
+Clause: The initial agreement runs for thirty-six months and renews only in writing.
+Label: TERM
+Clause: The buyer shall pay the annual subscription fee in quarterly instalments.
+Label: FEES
+Clause: The provider commits to 99.95 percent monthly service availability.
+Label: SERVICE LEVEL
+Clause: The vendor must report cybersecurity breaches to the customer within one day.
+Label: SECURITY
+Clause: Either party may terminate the contract for an uncured material breach.
+Label: TERMINATION
+
+Now classify this unseen clause:
+Clause: {{CLAUSE}}
+Label:

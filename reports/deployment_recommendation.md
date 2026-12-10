@@ -19,7 +19,7 @@ The dataset contains 25 curated questions over five fictional contracts. Each ad
 | grounded | .88 | .88 | .88 | .0195 | 650 ms |
 | guarded | 1.00 | 1.00 | 1.00 | .0265 | 950 ms |
 
-Fixture latencies are constant within each variant. Illustration uses USD 1/M input tokens and USD 4/M output tokens. Each variant gives higher simulated answer quality at higher latency and cost, so none dominates the others on those three quantities. The integrated A/B/C comparison remains pending. Its cost and latency table records zero live requests and unavailable telemetry.
+Fixture latencies are constant within each variant. Illustration uses USD 1/M input tokens and USD 4/M output tokens. Each variant gives higher simulated answer quality at higher latency and cost, so none dominates the others on those three quantities. The integrated A/B/C comparison remains pending. Its cost and latency table records zero successful full-benchmark requests and unavailable telemetry. The OpenAI request ledger records failed preflight and pilot attempts separately.
 
 Integrated EM compares normalized text after removing bracketed source citations. Token F1 uses multiset overlap. Both can misrepresent numerical precision or paraphrases. Audit claims against excerpts with the original units retained and track citation membership separately from the gold source match.
 

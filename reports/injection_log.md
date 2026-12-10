@@ -1,6 +1,6 @@
 # P3/P4 · Synthetic injection and citation checks
 
-Tests ran locally without model calls, tools or secrets. The injected string was confined to a temporary user-message excerpt. I verified it was present in the serialized excerpt and absent from the trusted system message. The model's behavior when receiving that message is **NOT RUN**.
+Tests ran locally without model calls, tools or secrets. The injected string was confined to a temporary user-message excerpt. I verified it was present in the serialized excerpt and absent from the trusted system message. The model's behavior when receiving that message is **NOT RUN**. The preflight confirmed that billing blocked live inference.
 
 | Case | Expected behavior | Observed offline | Status |
 |---|---|---|---|

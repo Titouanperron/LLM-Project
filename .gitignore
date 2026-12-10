@@ -3,3 +3,12 @@
 __pycache__/
 *.pyc
 .DS_Store
+.env.*
+!.env.example
+*.pem
+*.key
+.venv*/
+venv/
+.pytest_cache/
+
+/p1/outputs/

@@ -34,22 +34,50 @@ python -m src.cache_demo
 cd ..
 ```
 
-## Optional live experiments
+## Recorded live status
 
-These were not run in the evidence supplied here because no API key was configured. Use an authorized OpenAI project, keep the key in the local environment and choose accessible model versions. P2 expects an explicit `OPENAI_MODEL`. Use a Python version supported by your platform's FAISS wheel.
+See [execution status](reports/live_execution_status.md) and [API cost by stage](outputs/api_cost_by_stage.csv) for the recorded run. The available data include the offline P1 confusion matrices, P3 lexical retrieval chart and P4 standalone fixture trade-off chart.
+
+## P1 and consolidated reproduction
+
+The repository includes an independent [P1 package](p1/README.md) with its original three prompts, input clauses and local evidence. P2–P4 share the top-level corpus. Configure `.env` locally using the names in `.env.example`.
 
 ```bash
-python -m pip install 'openai>=1.50,<3' 'numpy>=1.26,<3' 'faiss-cpu>=1.8,<2'
-python -m src.pa2_r1b --mode live --limit 3 --output outputs/pa2_live_pilot.jsonl
-# Inspect all pilot rows before running the full extraction.
-python -m src.pa2_r1b --mode live
-python -m src.rag --variant A
-python -m src.rag --variant B
-python -m src.rag --variant C
-python -m src.pipeline pa4
-python -m src.evidence
-# Configure OPENAI_JUDGE_MODEL before running.
-python -m src.judge
+python -m pip install -r requirements-live.txt
+(cd p1 && python -m unittest discover -s tests -v)
+(cd p1 && python -m src.pa1_experiment --variant all --mode offline)
+(cd p1 && python -m src.pa1_experiment --compare)
+python -m src.chart_evidence
 ```
 
-A uses lexical retrieval, B uses embeddings and C adds the citation guard to B. Save any live C run you want to retain before re-running C. The offline lexical run writes a separate baseline and preserves canonical C evidence when the live C file exists. Each live trial records request timings, model and token counts. Use `python -m src.evidence --help` for rate flags. Supply verified USD-per-million rates with pricing date and URL in the report to produce estimates. Estimates exclude the judge. End-to-end per-question time includes retrieval, one generation attempt and applicable guard processing. Indexing time is reported separately. Audit factual correctness, citation support and abstention manually after generation. Preserve manually audited CSVs before regenerating evidence.
+Source the environment from the repository root using a trusted local shell file. The usage ledger stores endpoint, HTTP status, model, timings and token counts. It omits credentials, prompts and HTTP headers.
+
+```bash
+set -a
+source .env
+set +a
+export LLM_USAGE_LEDGER="$PWD/outputs/api_usage.jsonl"
+python -m src.preflight
+python -m src.run_pa1 p1 --pilot
+# Inspect each label and confirm the three requests succeeded.
+python -m src.run_pa1 p1
+python -m src.pa2_r1b --mode live --limit 3 --output outputs/pa2_live_pilot.jsonl
+# Verify source IDs, numerical fields and evidence against the three source excerpts.
+python -m src.pa2_r1b --mode live
+for variant in A B C; do
+  python -m src.rag --variant "$variant" --limit 2
+  # Review both retrieved lists and answers before the full run.
+  python -m src.rag --variant "$variant"
+done
+python -m src.pipeline pa4
+python -m src.evidence --input-rate 0.15 --output-rate 0.60 --embedding-rate 0.02
+python -m src.judge --limit 1
+python -m src.judge
+python -m src.live_security
+python -m src.api_cost
+python -m src.chart_evidence
+```
+
+P1, P2 and the RAG variants preserve successful rows between interrupted runs. Keep the model configuration and inputs fixed when resuming. Use separate output files when changing the experiment. Inspect error codes before retrying HTTP 429 responses. An exhausted balance requires a billing change. A temporary limit can be retried subject to the SDK or extractor retry budget.
+
+Published [GPT-4o mini rates](https://developers.openai.com/api/docs/models/gpt-4o-mini), [GPT-4.1 mini rates](https://developers.openai.com/api/docs/models/gpt-4.1-mini) and [embedding rates](https://developers.openai.com/api/docs/models/text-embedding-3-small) were checked on 2026-12-10. The consolidated estimate applies those standard rates to actual response usage and includes pilots, judging and the security run when present. It is an estimate, since the invoice can reflect project-specific pricing and adjustments. Recheck rates on a new execution date.

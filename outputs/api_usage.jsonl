@@ -1,0 +1,18 @@
+{"stage": "pa1_pilot", "endpoint": "/v1/chat/completions", "status": 429, "model": null, "usage": {}, "http_ms": 1458.56}
+{"stage": "pa1_pilot", "endpoint": "/v1/chat/completions", "status": 429, "model": null, "usage": {}, "http_ms": 533.72}
+{"stage": "pa1_pilot", "endpoint": "/v1/chat/completions", "status": 429, "model": null, "usage": {}, "http_ms": 475.8}
+{"stage": "preflight", "endpoint": "/v1/chat/completions", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 233.77}
+{"stage": "preflight", "endpoint": "/v1/responses", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 7101.76}
+{"stage": "preflight", "endpoint": "/v1/embeddings", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 529.01}
+{"stage": "preflight", "endpoint": "/v1/chat/completions", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 283.23}
+{"stage": "pa1_pilot", "endpoint": "/v1/chat/completions", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 254.06}
+{"stage": "rag_A_pilot", "endpoint": "/v1/chat/completions", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 577.34}
+{"stage": "rag_A_pilot", "endpoint": "/v1/chat/completions", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 452.96}
+{"stage": "judge_pilot", "endpoint": "/v1/chat/completions", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 222.92}
+{"stage": "pa2", "endpoint": "/v1/responses", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 6925.5}
+{"stage": "pa2", "endpoint": "/v1/responses", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 4993.17}
+{"stage": "pa2", "endpoint": "/v1/responses", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 5304.09}
+{"stage": "preflight", "endpoint": "/v1/chat/completions", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 697.75}
+{"stage": "preflight", "endpoint": "/v1/responses", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 5784.61}
+{"stage": "preflight", "endpoint": "/v1/embeddings", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 162.23}
+{"stage": "preflight", "endpoint": "/v1/chat/completions", "status": 429, "error_code": "credit_balance_exhausted", "model": null, "usage": {}, "http_ms": 165.72}

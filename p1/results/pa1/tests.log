@@ -1,0 +1,24 @@
+test_25_questions (test_integrated.IntegratedTests.test_25_questions) ... ok
+test_25_sections (test_integrated.IntegratedTests.test_25_sections) ... ok
+test_50_clauses (test_integrated.IntegratedTests.test_50_clauses) ... ok
+test_metric (test_integrated.IntegratedTests.test_metric) ... ok
+test_pa1 (test_integrated.IntegratedTests.test_pa1) ... ok
+test_pa2 (test_integrated.IntegratedTests.test_pa2) ... ok
+test_pa3 (test_integrated.IntegratedTests.test_pa3) ... ok
+test_pa4 (test_integrated.IntegratedTests.test_pa4) ... ok
+test_full_offline_and_compare (test_pa1_r1a.PA1R1ATests.test_full_offline_and_compare) ... ok
+test_normalization (test_pa1_r1a.PA1R1ATests.test_normalization) ... ok
+test_prompt_no_gold_label_leak (test_pa1_r1a.PA1R1ATests.test_prompt_no_gold_label_leak) ... ok
+test_shared_ids_taxonomy (test_pa1_r1a.PA1R1ATests.test_shared_ids_taxonomy) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.021s
+
+OK
+zero_shot: 50 rows, offline, <temporary test directory>/zero_shot_predictions.csv
+few_shot: 50 rows, offline, <temporary test directory>/few_shot_predictions.csv
+guided: 50 rows, offline, <temporary test directory>/guided_predictions.csv
+{'variant': 'zero_shot', 'n': 50, 'correct': 30, 'accuracy': '0.600', 'invalid': 14, 'api_errors': 0, 'origin': 'keyword_heuristic_not_llm'}
+{'variant': 'few_shot', 'n': 50, 'correct': 30, 'accuracy': '0.600', 'invalid': 14, 'api_errors': 0, 'origin': 'keyword_heuristic_not_llm'}
+{'variant': 'guided', 'n': 50, 'correct': 30, 'accuracy': '0.600', 'invalid': 14, 'api_errors': 0, 'origin': 'keyword_heuristic_not_llm'}
+WARNING: Offline heuristic results are NOT LLM accuracy measurements.

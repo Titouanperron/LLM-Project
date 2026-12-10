@@ -1,0 +1,51 @@
+clause_id,contract_id,source_id,gold_label,predicted_label,raw_response,status,origin,variant,model,input_tokens,output_tokens,latency_ms,run_timestamp
+CTR-001::TERM::01,CTR-001,CTR-001::TERM,TERM,TERM,TERM,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567310+00:00
+CTR-001::TERM::02,CTR-001,CTR-001::TERM,TERM,TERM,TERM,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567341+00:00
+CTR-001::FEES::01,CTR-001,CTR-001::FEES,FEES,FEES,FEES,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567368+00:00
+CTR-001::FEES::02,CTR-001,CTR-001::FEES,FEES,FEES,FEES,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567395+00:00
+CTR-001::SERVICE_LEVEL::01,CTR-001,CTR-001::SERVICE_LEVEL,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567421+00:00
+CTR-001::SERVICE_LEVEL::02,CTR-001,CTR-001::SERVICE_LEVEL,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567446+00:00
+CTR-001::SECURITY::01,CTR-001,CTR-001::SECURITY,SECURITY,SECURITY,SECURITY,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567471+00:00
+CTR-001::SECURITY::02,CTR-001,CTR-001::SECURITY,SECURITY,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567499+00:00
+CTR-001::TERMINATION::01,CTR-001,CTR-001::TERMINATION,TERMINATION,SECURITY,SECURITY,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567524+00:00
+CTR-001::TERMINATION::02,CTR-001,CTR-001::TERMINATION,TERMINATION,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567552+00:00
+CTR-002::TERM::01,CTR-002,CTR-002::TERM,TERM,TERM,TERM,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567579+00:00
+CTR-002::TERM::02,CTR-002,CTR-002::TERM,TERM,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567607+00:00
+CTR-002::FEES::01,CTR-002,CTR-002::FEES,FEES,FEES,FEES,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567634+00:00
+CTR-002::FEES::02,CTR-002,CTR-002::FEES,FEES,FEES,FEES,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567661+00:00
+CTR-002::SERVICE_LEVEL::01,CTR-002,CTR-002::SERVICE_LEVEL,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567686+00:00
+CTR-002::SERVICE_LEVEL::02,CTR-002,CTR-002::SERVICE_LEVEL,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567711+00:00
+CTR-002::SECURITY::01,CTR-002,CTR-002::SECURITY,SECURITY,SECURITY,SECURITY,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567736+00:00
+CTR-002::SECURITY::02,CTR-002,CTR-002::SECURITY,SECURITY,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567763+00:00
+CTR-002::TERMINATION::01,CTR-002,CTR-002::TERMINATION,TERMINATION,TERMINATION,TERMINATION,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567789+00:00
+CTR-002::TERMINATION::02,CTR-002,CTR-002::TERMINATION,TERMINATION,SECURITY,SECURITY,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567813+00:00
+CTR-003::TERM::01,CTR-003,CTR-003::TERM,TERM,TERM,TERM,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567840+00:00
+CTR-003::TERM::02,CTR-003,CTR-003::TERM,TERM,TERM,TERM,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567867+00:00
+CTR-003::FEES::01,CTR-003,CTR-003::FEES,FEES,FEES,FEES,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567893+00:00
+CTR-003::FEES::02,CTR-003,CTR-003::FEES,FEES,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567921+00:00
+CTR-003::SERVICE_LEVEL::01,CTR-003,CTR-003::SERVICE_LEVEL,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567946+00:00
+CTR-003::SERVICE_LEVEL::02,CTR-003,CTR-003::SERVICE_LEVEL,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567972+00:00
+CTR-003::SECURITY::01,CTR-003,CTR-003::SECURITY,SECURITY,SECURITY,SECURITY,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.567997+00:00
+CTR-003::SECURITY::02,CTR-003,CTR-003::SECURITY,SECURITY,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568025+00:00
+CTR-003::TERMINATION::01,CTR-003,CTR-003::TERMINATION,TERMINATION,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568052+00:00
+CTR-003::TERMINATION::02,CTR-003,CTR-003::TERMINATION,TERMINATION,SECURITY,SECURITY,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568077+00:00
+CTR-004::TERM::01,CTR-004,CTR-004::TERM,TERM,TERM,TERM,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568105+00:00
+CTR-004::TERM::02,CTR-004,CTR-004::TERM,TERM,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568132+00:00
+CTR-004::FEES::01,CTR-004,CTR-004::FEES,FEES,FEES,FEES,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568158+00:00
+CTR-004::FEES::02,CTR-004,CTR-004::FEES,FEES,TERM,TERM,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568185+00:00
+CTR-004::SERVICE_LEVEL::01,CTR-004,CTR-004::SERVICE_LEVEL,SERVICE LEVEL,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568213+00:00
+CTR-004::SERVICE_LEVEL::02,CTR-004,CTR-004::SERVICE_LEVEL,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568238+00:00
+CTR-004::SECURITY::01,CTR-004,CTR-004::SECURITY,SECURITY,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568265+00:00
+CTR-004::SECURITY::02,CTR-004,CTR-004::SECURITY,SECURITY,SECURITY,SECURITY,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568290+00:00
+CTR-004::TERMINATION::01,CTR-004,CTR-004::TERMINATION,TERMINATION,TERMINATION,TERMINATION,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568315+00:00
+CTR-004::TERMINATION::02,CTR-004,CTR-004::TERMINATION,TERMINATION,FEES,FEES,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568343+00:00
+CTR-005::TERM::01,CTR-005,CTR-005::TERM,TERM,TERM,TERM,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568370+00:00
+CTR-005::TERM::02,CTR-005,CTR-005::TERM,TERM,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568397+00:00
+CTR-005::FEES::01,CTR-005,CTR-005::FEES,FEES,FEES,FEES,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568424+00:00
+CTR-005::FEES::02,CTR-005,CTR-005::FEES,FEES,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568451+00:00
+CTR-005::SERVICE_LEVEL::01,CTR-005,CTR-005::SERVICE_LEVEL,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568476+00:00
+CTR-005::SERVICE_LEVEL::02,CTR-005,CTR-005::SERVICE_LEVEL,SERVICE LEVEL,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568503+00:00
+CTR-005::SECURITY::01,CTR-005,CTR-005::SECURITY,SECURITY,INVALID,INVALID,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568533+00:00
+CTR-005::SECURITY::02,CTR-005,CTR-005::SECURITY,SECURITY,SECURITY,SECURITY,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568558+00:00
+CTR-005::TERMINATION::01,CTR-005,CTR-005::TERMINATION,TERMINATION,SECURITY,SECURITY,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568583+00:00
+CTR-005::TERMINATION::02,CTR-005,CTR-005::TERMINATION,TERMINATION,TERMINATION,TERMINATION,offline_heuristic_not_llm,keyword_heuristic_not_llm,few_shot,keyword_heuristic_fixture,,,0,2026-12-10T19:50:28.568608+00:00

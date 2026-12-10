@@ -1,0 +1,6 @@
+CONTRACT ID: CTR-003. Supplier: Cedar Networks GmbH. Service: network monitoring. Effective date: 2026-06-01.
+SECTION 1 — TERM. Initial term 36 months. The contract expires at the end of the term unless renewed by mutual written consent.
+SECTION 2 — FEES. Annual base fee EUR 95,000; additional sites cost EUR 2,000 each per year. No explicit annual escalation cap is included.
+SECTION 3 — SERVICE LEVEL. Availability target 99.95% monthly. If availability drops below 99.95%, Customer receives a 7% credit on the affected month's fee.
+SECTION 4 — SECURITY. Supplier will notify a confirmed breach affecting Customer data within 48 hours of confirmation.
+SECTION 5 — TERMINATION. Supplier has 20 days to cure a material breach after receiving written notice.

@@ -1,0 +1,6 @@
+Classify the PRIMARY topic of the contractual clause as exactly one of:
+TERM, FEES, SERVICE LEVEL, SECURITY, TERMINATION.
+Return only that exact uppercase label, no punctuation or explanation.
+
+Clause: {{CLAUSE}}
+Label:

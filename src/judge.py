@@ -18,15 +18,15 @@ RUBRIC = (
     "and a short rationale with the source ID where relevant."
 )
 
-def run():
-    from openai import OpenAI
-    client = OpenAI(timeout=30, max_retries=0)
+def run(limit=None):
+    from .provider import client as provider_client
+    client = provider_client("judge_pilot" if limit else "judge")
     model = os.environ["OPENAI_JUDGE_MODEL"]
     corpus = {s["source_id"]: s for s in sections()}
     seed = 42
     rng = random.Random(seed)
     with (ROOT / "reports" / "judge_cases.csv").open(newline="") as file:
-        cases = list(csv.DictReader(file))
+        cases = list(csv.DictReader(file))[:limit]
     records = []
     for case in cases:
         order = ["x", "y"]
@@ -64,7 +64,10 @@ def run():
         prior = first[key]
         r["order_difference"] = abs(prior - r["judge"]) if r["judge"] is not None and prior is not None else None
         r["order_applicability_changed"] = (prior is None) != (r["judge"] is None)
-    write_csv(OUT / "judge_calibration_live.csv", records)
+    write_csv(OUT / ("judge_pilot.csv" if limit else "judge_calibration_live.csv"), records)
 
 if __name__ == "__main__":
-    run()
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--limit", type=int, choices=range(1, 5))
+    run(parser.parse_args().limit)

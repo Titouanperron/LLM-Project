@@ -1,3 +1,5 @@
+test_unpriced_success_is_reported (test_api_cost.APICostTests.test_unpriced_success_is_reported) ... ok
+test_usage_formats_and_cached_rates (test_api_cost.APICostTests.test_usage_formats_and_cached_rates) ... ok
 test_cache_identity (test_guardrails.GuardrailTests.test_cache_identity) ... ok
 test_control_and_wrong_citation (test_guardrails.GuardrailTests.test_control_and_wrong_citation) ... ok
 test_marker_stays_in_data_message (test_guardrails.GuardrailTests.test_marker_stays_in_data_message) ... ok
@@ -24,6 +26,6 @@ test_three_demo_scenarios (test_pa2_r1b.TestPA2R1B.test_three_demo_scenarios) ..
 test_valid_fixture (test_pa2_r1b.TestPA2R1B.test_valid_fixture) ... ok
 
 ----------------------------------------------------------------------
-Ran 24 tests in 0.021s
+Ran 26 tests in 0.360s
 
 OK

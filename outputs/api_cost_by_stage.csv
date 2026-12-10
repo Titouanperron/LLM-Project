@@ -1,0 +1,6 @@
+stage,success,failed,unpriced,input_tokens,cached_tokens,output_tokens,estimated_usd
+judge_pilot,0,1,0,0,0,0,0
+pa1_pilot,0,4,0,0,0,0,0
+pa2,0,3,0,0,0,0,0
+preflight,0,8,0,0,0,0,0
+rag_A_pilot,0,2,0,0,0,0,0
