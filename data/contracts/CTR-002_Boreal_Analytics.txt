@@ -1,0 +1,6 @@
+CONTRACT ID: CTR-002. Supplier: Boreal Analytics Ltd. Service: business intelligence platform. Effective date: 2026-03-15.
+SECTION 1 — TERM. The agreement runs for 12 months and renews automatically for consecutive 12-month periods unless a party gives 45 days' written notice.
+SECTION 2 — FEES. Annual subscription EUR 78,000, payable annually. Annual renewals are subject to a price increase capped at 5%.
+SECTION 3 — SERVICE LEVEL. Availability target 99.50% each calendar month. A 10% monthly service credit applies if availability is below 99.50%.
+SECTION 4 — SECURITY. Confirmed security incidents affecting Customer data must be notified within 72 hours after confirmation. Primary processing takes place in the EEA.
+SECTION 5 — TERMINATION. Customer may terminate for uncured material breach following 15 days' written notice.

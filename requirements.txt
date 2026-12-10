@@ -1,0 +1,2 @@
+pydantic>=2,<3
+# Optional live dependencies are listed in README.md.
