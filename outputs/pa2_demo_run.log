@@ -1,0 +1,6 @@
+{
+  "file": "outputs/pa2_r1b_demo_evidence.json",
+  "scenarios": 3,
+  "injected_timeout_attempts": 3,
+  "warning": "All three demonstrations are offline simulations, not measured LLM performance"
+}

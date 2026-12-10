@@ -1,0 +1,25 @@
+{"chunk_id": "ASTER-SLA", "contract": "Aster", "text": "Aster agreement. uptime clause: 99.9%.", "topic": "uptime"}
+{"chunk_id": "ASTER-TERM", "contract": "Aster", "text": "Aster agreement. notice clause: 30 days.", "topic": "notice"}
+{"chunk_id": "ASTER-PAY", "contract": "Aster", "text": "Aster agreement. payment clause: 45 days.", "topic": "payment"}
+{"chunk_id": "ASTER-SEC", "contract": "Aster", "text": "Aster agreement. security clause: ISO 27001.", "topic": "security"}
+{"chunk_id": "ASTER-LIAB", "contract": "Aster", "text": "Aster agreement. liability clause: 12 months of fees.", "topic": "liability"}
+{"chunk_id": "BEACON-SLA", "contract": "Beacon", "text": "Beacon agreement. uptime clause: 99.9%.", "topic": "uptime"}
+{"chunk_id": "BEACON-TERM", "contract": "Beacon", "text": "Beacon agreement. notice clause: 30 days.", "topic": "notice"}
+{"chunk_id": "BEACON-PAY", "contract": "Beacon", "text": "Beacon agreement. payment clause: 45 days.", "topic": "payment"}
+{"chunk_id": "BEACON-SEC", "contract": "Beacon", "text": "Beacon agreement. security clause: ISO 27001.", "topic": "security"}
+{"chunk_id": "BEACON-LIAB", "contract": "Beacon", "text": "Beacon agreement. liability clause: 12 months of fees.", "topic": "liability"}
+{"chunk_id": "CEDAR-SLA", "contract": "Cedar", "text": "Cedar agreement. uptime clause: 99.9%.", "topic": "uptime"}
+{"chunk_id": "CEDAR-TERM", "contract": "Cedar", "text": "Cedar agreement. notice clause: 30 days.", "topic": "notice"}
+{"chunk_id": "CEDAR-PAY", "contract": "Cedar", "text": "Cedar agreement. payment clause: 45 days.", "topic": "payment"}
+{"chunk_id": "CEDAR-SEC", "contract": "Cedar", "text": "Cedar agreement. security clause: ISO 27001.", "topic": "security"}
+{"chunk_id": "CEDAR-LIAB", "contract": "Cedar", "text": "Cedar agreement. liability clause: 12 months of fees.", "topic": "liability"}
+{"chunk_id": "DELTA-SLA", "contract": "Delta", "text": "Delta agreement. uptime clause: 99.9%.", "topic": "uptime"}
+{"chunk_id": "DELTA-TERM", "contract": "Delta", "text": "Delta agreement. notice clause: 30 days.", "topic": "notice"}
+{"chunk_id": "DELTA-PAY", "contract": "Delta", "text": "Delta agreement. payment clause: 45 days.", "topic": "payment"}
+{"chunk_id": "DELTA-SEC", "contract": "Delta", "text": "Delta agreement. security clause: ISO 27001.", "topic": "security"}
+{"chunk_id": "DELTA-LIAB", "contract": "Delta", "text": "Delta agreement. liability clause: 12 months of fees.", "topic": "liability"}
+{"chunk_id": "EVERGREEN-SLA", "contract": "Evergreen", "text": "Evergreen agreement. uptime clause: 99.9%.", "topic": "uptime"}
+{"chunk_id": "EVERGREEN-TERM", "contract": "Evergreen", "text": "Evergreen agreement. notice clause: 30 days.", "topic": "notice"}
+{"chunk_id": "EVERGREEN-PAY", "contract": "Evergreen", "text": "Evergreen agreement. payment clause: 45 days.", "topic": "payment"}
+{"chunk_id": "EVERGREEN-SEC", "contract": "Evergreen", "text": "Evergreen agreement. security clause: ISO 27001.", "topic": "security"}
+{"chunk_id": "EVERGREEN-LIAB", "contract": "Evergreen", "text": "Evergreen agreement. liability clause: 12 months of fees.", "topic": "liability"}

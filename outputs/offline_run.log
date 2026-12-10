@@ -1,0 +1,28 @@
+{
+  "activity": "pa2",
+  "file": "outputs/pa2_r1b_offline.jsonl",
+  "input_records": 25,
+  "output_records": 25,
+  "ok": 25,
+  "review": 0,
+  "errors": 0,
+  "mode": "offline",
+  "warning": "Offline fixtures are NOT LLM output or accuracy evidence"
+}
+{
+  "activity": "pa3",
+  "questions": 25,
+  "retrieval_hits_at_3": 23,
+  "output": "outputs/pa3_lexical.jsonl",
+  "mode": "offline",
+  "index_ms": null,
+  "index_tokens": null
+}
+{
+  "activity": "pa4",
+  "questions": 25,
+  "retrieval_hit_rate": 0.92,
+  "scored_generation_count": 0,
+  "output": "outputs/pa4_evaluation.csv",
+  "WARNING": "For offline PA3, generation metrics are intentionally blank; cannot invent LLM measurements."
+}

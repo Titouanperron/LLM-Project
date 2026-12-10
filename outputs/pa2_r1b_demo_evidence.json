@@ -1,0 +1,51 @@
+{
+  "mode": "offline_simulation_not_llm",
+  "scenarios": [
+    {
+      "id": "S1",
+      "name": "successful validated extraction",
+      "status": "ok",
+      "result": {
+        "source_id": "CTR-001::FEES",
+        "contract_id": "CTR-001",
+        "section": "FEES",
+        "supplier": "Aurora Cloud Systems",
+        "category": "FEES",
+        "amount_mentioned": "EUR 120,000",
+        "percentage_mentioned": "3%",
+        "key_obligation": "Fixed annual fee EUR 120,000, billed quarterly in advance. The annual price may increase at renewal by at most 3%.",
+        "evidence_quote": "Fixed annual fee EUR 120,000, billed quarterly in advance. The annual price may increase at renewal by at most 3%.",
+        "requires_review": false,
+        "review_reason": null
+      }
+    },
+    {
+      "id": "S2",
+      "name": "human review",
+      "status": "review",
+      "result": {
+        "source_id": "DEMO::SECURITY_REVIEW",
+        "contract_id": "DEMO",
+        "section": "SECURITY",
+        "supplier": "Synthetic Demo Supplier",
+        "category": "SECURITY",
+        "amount_mentioned": null,
+        "percentage_mentioned": null,
+        "key_obligation": "Ambiguous notification and restoration obligations",
+        "evidence_quote": "Notification must occur promptly;",
+        "requires_review": true,
+        "review_reason": "No specific deadline and two potential obligation types"
+      }
+    },
+    {
+      "id": "S3",
+      "name": "controlled technical failure",
+      "status": "error",
+      "result": {
+        "type": "TimeoutError",
+        "attempts": 3,
+        "handled": true
+      }
+    }
+  ]
+}

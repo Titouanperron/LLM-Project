@@ -1,0 +1,10 @@
+{
+  "mode": "SIMULATED FIXTURE \u2014 not actual LLM performance",
+  "variant": "guarded",
+  "n": 25,
+  "exact_match": 1.0,
+  "token_f1": 1.0,
+  "citation_rate": 1.0,
+  "estimated_cost_usd": 0.0265,
+  "mean_latency_ms": 950.0
+}

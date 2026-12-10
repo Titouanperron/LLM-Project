@@ -1,0 +1,25 @@
+{"id": "aster_uptime", "answer": "99.9%", "citations": ["ASTER-SLA"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "aster_notice", "answer": "30 days", "citations": ["ASTER-TERM"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "aster_payment", "answer": "45 days", "citations": ["ASTER-PAY"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "aster_security", "answer": "ISO 27001", "citations": ["ASTER-SEC"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "aster_liability", "answer": "12 months of fees", "citations": ["ASTER-LIAB"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "beacon_uptime", "answer": "99.9%", "citations": ["BEACON-SLA"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "beacon_notice", "answer": "30 days", "citations": ["BEACON-TERM"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "beacon_payment", "answer": "45 days", "citations": ["BEACON-PAY"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "beacon_security", "answer": "ISO 27001", "citations": ["BEACON-SEC"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "beacon_liability", "answer": "12 months of fees", "citations": ["BEACON-LIAB"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "cedar_uptime", "answer": "99.9%", "citations": ["CEDAR-SLA"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "cedar_notice", "answer": "30 days", "citations": ["CEDAR-TERM"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "cedar_payment", "answer": "45 days", "citations": ["CEDAR-PAY"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "cedar_security", "answer": "ISO 27001", "citations": ["CEDAR-SEC"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "cedar_liability", "answer": "12 months of fees", "citations": ["CEDAR-LIAB"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "delta_uptime", "answer": "99.9%", "citations": ["DELTA-SLA"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "delta_notice", "answer": "30 days", "citations": ["DELTA-TERM"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "delta_payment", "answer": "45 days", "citations": ["DELTA-PAY"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "delta_security", "answer": "ISO 27001", "citations": ["DELTA-SEC"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "delta_liability", "answer": "12 months of fees", "citations": ["DELTA-LIAB"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "evergreen_uptime", "answer": "99.9%", "citations": ["EVERGREEN-SLA"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "evergreen_notice", "answer": "30 days", "citations": ["EVERGREEN-TERM"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "evergreen_payment", "answer": "45 days", "citations": ["EVERGREEN-PAY"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "evergreen_security", "answer": "ISO 27001", "citations": ["EVERGREEN-SEC"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}
+{"id": "evergreen_liability", "answer": "12 months of fees", "citations": ["EVERGREEN-LIAB"], "latency_ms": 950, "input_tokens": 760, "output_tokens": 75}

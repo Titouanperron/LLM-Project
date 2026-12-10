@@ -1,0 +1,1 @@
+{'requests': 100, 'misses': 20, 'hits': 80, 'hit_rate': 0.8}

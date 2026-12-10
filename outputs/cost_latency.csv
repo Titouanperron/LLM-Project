@@ -1,0 +1,4 @@
+variant,configuration,status,requests,errors,mean_ms,p95_ms,indexing_ms,input_tokens,output_tokens,embedding_tokens,estimated_usd,quality,input_usd_per_m,output_usd_per_m,embedding_usd_per_m
+A,lexical + LLM,NOT RUN,0,,,,,,,,,NOT RUN,,,
+B,embedding + LLM,NOT RUN,0,,,,,,,,,NOT RUN,,,
+C,embedding + LLM + guard,NOT RUN,0,,,,,,,,,NOT RUN,,,

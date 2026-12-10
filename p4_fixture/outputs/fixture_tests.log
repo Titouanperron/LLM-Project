@@ -1,0 +1,13 @@
+test_cost (test_pa4.PA4Tests.test_cost) ... ok
+test_dataset_25_unique (test_pa4.PA4Tests.test_dataset_25_unique) ... ok
+test_f1 (test_pa4.PA4Tests.test_f1) ... ok
+test_fixture_evaluation (test_pa4.PA4Tests.test_fixture_evaluation) ... ok
+test_hash_deterministic (test_pa4.PA4Tests.test_hash_deterministic) ... ok
+test_normalized_exact_match (test_pa4.PA4Tests.test_normalized_exact_match) ... ok
+test_pareto (test_pa4.PA4Tests.test_pareto) ... ok
+test_security (test_pa4.PA4Tests.test_security) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK

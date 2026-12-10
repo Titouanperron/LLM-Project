@@ -1,0 +1,6 @@
+case,source_id,question,reference,x,y,x_accuracy,x_grounding,x_citations,x_abstention,y_accuracy,y_grounding,y_citations,y_abstention
+J1,CTR-001::FEES,What is the annual fixed fee?,"EUR 120,000 annually","EUR 120,000 [CTR-001::FEES]","EUR 12,000 [CTR-001::FEES]",5,5,5,,1,1,1,
+J2,CTR-003::SERVICE_LEVEL,What is minimum monthly availability?,99.95%,99.95% [CTR-003::SERVICE_LEVEL],99.95% [CTR-003::FEES],5,5,5,,5,1,1,
+J3,CTR-001::FEES,How many users are included?,UNKNOWN,UNKNOWN,100 users [CTR-001::FEES],5,,,5,1,1,1,1
+J4,CTR-002::TERM,Does Boreal renew automatically?,Yes,Yes [CTR-002::TERM],UNKNOWN,5,5,5,,1,1,1,
+J5,CTR-005::SERVICE_LEVEL,What is the monthly availability target and stated service-credit remedy?,99.00% monthly and no stated service-credit remedy,99.00% monthly with no stated service-credit remedy [CTR-005::SERVICE_LEVEL],99.00% monthly [CTR-005::SERVICE_LEVEL],5,5,5,,3,5,5,

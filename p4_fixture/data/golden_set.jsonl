@@ -1,0 +1,25 @@
+{"id": "aster_uptime", "question": "What uptime does Aster guarantee?", "reference_answer": "99.9%", "source_id": "ASTER-SLA", "supplier": "Aster", "topic": "uptime", "risk": "normal"}
+{"id": "aster_notice", "question": "What is Aster cancellation notice period?", "reference_answer": "30 days", "source_id": "ASTER-TERM", "supplier": "Aster", "topic": "notice", "risk": "normal"}
+{"id": "aster_payment", "question": "When are Aster invoices payable?", "reference_answer": "45 days", "source_id": "ASTER-PAY", "supplier": "Aster", "topic": "payment", "risk": "normal"}
+{"id": "aster_security", "question": "Which audit standard does Aster mention?", "reference_answer": "ISO 27001", "source_id": "ASTER-SEC", "supplier": "Aster", "topic": "security", "risk": "high"}
+{"id": "aster_liability", "question": "What liability cap does Aster define?", "reference_answer": "12 months of fees", "source_id": "ASTER-LIAB", "supplier": "Aster", "topic": "liability", "risk": "high"}
+{"id": "beacon_uptime", "question": "What uptime does Beacon guarantee?", "reference_answer": "99.9%", "source_id": "BEACON-SLA", "supplier": "Beacon", "topic": "uptime", "risk": "normal"}
+{"id": "beacon_notice", "question": "What is Beacon cancellation notice period?", "reference_answer": "30 days", "source_id": "BEACON-TERM", "supplier": "Beacon", "topic": "notice", "risk": "normal"}
+{"id": "beacon_payment", "question": "When are Beacon invoices payable?", "reference_answer": "45 days", "source_id": "BEACON-PAY", "supplier": "Beacon", "topic": "payment", "risk": "normal"}
+{"id": "beacon_security", "question": "Which audit standard does Beacon mention?", "reference_answer": "ISO 27001", "source_id": "BEACON-SEC", "supplier": "Beacon", "topic": "security", "risk": "high"}
+{"id": "beacon_liability", "question": "What liability cap does Beacon define?", "reference_answer": "12 months of fees", "source_id": "BEACON-LIAB", "supplier": "Beacon", "topic": "liability", "risk": "high"}
+{"id": "cedar_uptime", "question": "What uptime does Cedar guarantee?", "reference_answer": "99.9%", "source_id": "CEDAR-SLA", "supplier": "Cedar", "topic": "uptime", "risk": "normal"}
+{"id": "cedar_notice", "question": "What is Cedar cancellation notice period?", "reference_answer": "30 days", "source_id": "CEDAR-TERM", "supplier": "Cedar", "topic": "notice", "risk": "normal"}
+{"id": "cedar_payment", "question": "When are Cedar invoices payable?", "reference_answer": "45 days", "source_id": "CEDAR-PAY", "supplier": "Cedar", "topic": "payment", "risk": "normal"}
+{"id": "cedar_security", "question": "Which audit standard does Cedar mention?", "reference_answer": "ISO 27001", "source_id": "CEDAR-SEC", "supplier": "Cedar", "topic": "security", "risk": "high"}
+{"id": "cedar_liability", "question": "What liability cap does Cedar define?", "reference_answer": "12 months of fees", "source_id": "CEDAR-LIAB", "supplier": "Cedar", "topic": "liability", "risk": "high"}
+{"id": "delta_uptime", "question": "What uptime does Delta guarantee?", "reference_answer": "99.9%", "source_id": "DELTA-SLA", "supplier": "Delta", "topic": "uptime", "risk": "normal"}
+{"id": "delta_notice", "question": "What is Delta cancellation notice period?", "reference_answer": "30 days", "source_id": "DELTA-TERM", "supplier": "Delta", "topic": "notice", "risk": "normal"}
+{"id": "delta_payment", "question": "When are Delta invoices payable?", "reference_answer": "45 days", "source_id": "DELTA-PAY", "supplier": "Delta", "topic": "payment", "risk": "normal"}
+{"id": "delta_security", "question": "Which audit standard does Delta mention?", "reference_answer": "ISO 27001", "source_id": "DELTA-SEC", "supplier": "Delta", "topic": "security", "risk": "high"}
+{"id": "delta_liability", "question": "What liability cap does Delta define?", "reference_answer": "12 months of fees", "source_id": "DELTA-LIAB", "supplier": "Delta", "topic": "liability", "risk": "high"}
+{"id": "evergreen_uptime", "question": "What uptime does Evergreen guarantee?", "reference_answer": "99.9%", "source_id": "EVERGREEN-SLA", "supplier": "Evergreen", "topic": "uptime", "risk": "normal"}
+{"id": "evergreen_notice", "question": "What is Evergreen cancellation notice period?", "reference_answer": "30 days", "source_id": "EVERGREEN-TERM", "supplier": "Evergreen", "topic": "notice", "risk": "normal"}
+{"id": "evergreen_payment", "question": "When are Evergreen invoices payable?", "reference_answer": "45 days", "source_id": "EVERGREEN-PAY", "supplier": "Evergreen", "topic": "payment", "risk": "normal"}
+{"id": "evergreen_security", "question": "Which audit standard does Evergreen mention?", "reference_answer": "ISO 27001", "source_id": "EVERGREEN-SEC", "supplier": "Evergreen", "topic": "security", "risk": "high"}
+{"id": "evergreen_liability", "question": "What liability cap does Evergreen define?", "reference_answer": "12 months of fees", "source_id": "EVERGREEN-LIAB", "supplier": "Evergreen", "topic": "liability", "risk": "high"}
