@@ -5,6 +5,9 @@ from pathlib import Path
 from time import perf_counter
 
 def client(stage, *, max_retries=2, timeout=30):
+    if os.getenv("LLM_BACKEND") == "ollama":
+        from .ollama_provider import LocalClient
+        return LocalClient(stage, timeout, max_retries)
     import httpx
     from openai import OpenAI
 

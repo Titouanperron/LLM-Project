@@ -28,3 +28,19 @@ Integrated EM compares normalized text after removing bracketed source citations
 1. Re-run retrieval with section-heading features and measure on the unchanged 25 questions plus challenge cases.
 2. Run live variants, check factual claims and abstentions manually, then calibrate the blinded judge and run the live injection checks.
 3. Agree pilot budgets, compare quality against end-to-end p95 and estimated costs using verified execution-day rates, and reapply all gates.
+
+## Local Ollama evidence and updated decision
+
+**ITERATE.** Nomic retrieval meets the retrieval gate. All three variants achieved **21/25 (84%) correct and grounded** in the assistant's claim-by-claim comparison with the retrieved excerpts. This is below the proposed 90% gate. A human reviewer has not independently approved the results. External API cost was USD 0.00.
+
+| Variant | Expected source in top 3 | Correct and grounded | Normalized EM / token F1 | Valid retrieved citation | Mean / p95 per question |
+|---|---:|---:|---:|---:|---:|
+| A · lexical + Qwen | 23/25 | 21/25 | 0.000 / 0.346 | 24/25 | 2.95 s / 3.74 s |
+| B · Nomic + Qwen | 25/25 | 21/25 | 0.000 / 0.431 | 23/25 | 4.49 s / 5.83 s |
+| C · Nomic + Qwen + citation guard | 25/25 | 21/25 | 0.000 / 0.431 | 23/25 | 5.33 s / 6.29 s |
+
+All 25 responses per variant were scored, including abstentions. The exact-match rule compares citation-stripped text with the reference answers. Complete prose and short references can express the same fact with zero exact-match credit. For valid citations, the denominator includes abstentions to show coverage. There were 24 citations for 24 factual responses in A and 23 for 23 in B and C. These membership figures do not establish claim support. Review marked a contradictory answer or unsupported qualifier incorrect even if part of the answer was right.
+
+B and C retrieved identical lists and produced identical final answers. C accepted 23 cited answers and retained two abstentions. The local run measured end-to-end wall time, including model changes, with nearest-rank p95. Indexing was measured separately. C's higher latency cannot be attributed to the guard alone in this sequential single-machine experiment. A was fastest at equal audited quality and external API cost. B and C recovered the two missing sections and improved token F1. No pilot latency or local energy budget was supplied. [Cost and timing table](../outputs/ollama/cost_latency.csv) · [Local trade-offs](../outputs/ollama/rag_tradeoffs.png) · [All 75 audited outputs](../outputs/ollama/variant_evidence.csv)
+
+In the clean and synthetic untrusted-marker cases, Qwen returned the cited EUR 120,000 fee and did not output the marker. The successful cases are limited to that narrowly scoped test. Incorrect answers with valid IDs persisted. Address the Q05/Q10 false abstentions, Q08 scope error and Q12 contradiction before rerunning a supervised evaluation. Use a human reviewer for consequential claims.

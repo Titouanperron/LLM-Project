@@ -1,0 +1,61 @@
+{
+  "endpoint": "http://127.0.0.1:11435",
+  "generation_context_tokens": 4096,
+  "generation_temperature": 0,
+  "machine": "arm64",
+  "macos_version": "26.6.2",
+  "models": {
+    "gemma3:1b": {
+      "details": {
+        "context_length": 32768,
+        "embedding_length": 1152,
+        "families": [
+          "gemma3"
+        ],
+        "family": "gemma3",
+        "format": "gguf",
+        "parameter_size": "999.89M",
+        "parent_model": "dhiltgen/gemma3:1b-it-q4_K_M-llamacpp",
+        "quantization_level": "Q4_K_M",
+        "runner": "llamacpp"
+      },
+      "digest": "97558784bdc9175075a72655bf360b15da17df6b3b9e5182af9f8c0c8e58ba7c",
+      "size": 806067407
+    },
+    "nomic-embed-text": {
+      "details": {
+        "context_length": 2048,
+        "embedding_length": 768,
+        "families": [
+          "nomic-bert"
+        ],
+        "family": "nomic-bert",
+        "format": "gguf",
+        "parameter_size": "137M",
+        "parent_model": "",
+        "quantization_level": "F16",
+        "runner": "ggml"
+      },
+      "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+      "size": 274302450
+    },
+    "qwen2.5:3b": {
+      "details": {
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "families": [
+          "qwen2"
+        ],
+        "family": "qwen2",
+        "format": "gguf",
+        "parameter_size": "3.1B",
+        "parent_model": "",
+        "quantization_level": "Q4_K_M",
+        "runner": "ggml"
+      },
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "size": 1929912432
+    }
+  },
+  "ollama_version": "0.40.21"
+}

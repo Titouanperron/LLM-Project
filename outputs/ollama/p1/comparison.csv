@@ -1,0 +1,4 @@
+variant,n,correct,accuracy,invalid,api_errors,origin
+zero_shot,50,38,0.760,0,0,ollama_local
+few_shot,50,45,0.900,0,0,ollama_local
+guided,50,48,0.960,0,0,ollama_local

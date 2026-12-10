@@ -1,0 +1,76 @@
+variant,question_id,factual_correct,claims_supported,audit_note
+A,Q01,yes,yes,Annual amount and currency match Aurora FEES.
+A,Q02,yes,yes,Monthly availability 99.95% matches Cedar SERVICE_LEVEL.
+A,Q03,yes,yes,Automatic renewal and 45-day notice exception are supported.
+A,Q04,yes,yes,24 hours after confirmation and undue-delay condition are supported.
+A,Q05,yes,yes,Retrieved Delta contract ID identifies the supplier. 60 days and the exit fee are supported.
+A,Q06,yes,yes,The source expressly excludes a contractual cap on the variable charge.
+A,Q07,yes,yes,Boreal renewal cap is 5%.
+A,Q08,yes,yes,Delta service-level section expressly lacks a monthly target.
+A,Q09,yes,yes,Cedar initial term is 36 months.
+A,Q10,yes,yes,Evergreen processing must remain in the EEA.
+A,Q11,yes,yes,The 3% renewal cap and additional fee details are in the same excerpt.
+A,Q12,yes,yes,No explicit annual escalation cap is stated.
+A,Q13,no,no,Security excerpt was cited for the term question. It does not support the section attribution.
+A,Q14,yes,yes,"Availability, scheduled-maintenance exclusion and credit are supported."
+A,Q15,no,n/a,Correct abstention for the retrieved excerpts. The reference termination provision was missing.
+A,Q16,yes,yes,Monthly target and 10% credit condition are supported.
+A,Q17,yes,yes,72-hour notification deadline and EEA processing are supported.
+A,Q18,yes,yes,Uncured breach and 15 days of written notice are supported.
+A,Q19,yes,yes,Confirmed breach affecting customer data and 48-hour deadline are supported.
+A,Q20,no,no,The answer reports initial duration and falsely attributes the TERM excerpt to TERMINATION.
+A,Q21,no,no,The answer substitutes the fee section for the requested term section.
+A,Q22,yes,yes,Monthly fee and fixed-pricing condition are supported.
+A,Q23,yes,yes,24-hour deadline starts at confirmation of a personal-data breach.
+A,Q24,yes,yes,12 months and both parties’ written approval are supported.
+A,Q25,yes,yes,99.00% monthly and absence of stated service credit are supported.
+B,Q01,yes,yes,Annual amount and currency match Aurora FEES.
+B,Q02,yes,yes,The 99.95% target and added 7% credit statement are both supported.
+B,Q03,yes,yes,Automatic renewal and 45-day notice exception are supported.
+B,Q04,yes,yes,24 hours after confirmation and undue-delay condition are supported.
+B,Q05,no,n/a,Unnecessary abstention. The top Delta termination excerpt directly answers the question.
+B,Q06,yes,yes,The source expressly excludes a contractual cap on the variable charge.
+B,Q07,yes,yes,Boreal renewal cap is 5%.
+B,Q08,no,no,"Correct no-uptime conclusion, but the answer adds an unsupported limitation to priority-one incidents."
+B,Q09,yes,yes,Cedar initial term is 36 months.
+B,Q10,no,n/a,Unnecessary abstention. The top security excerpt explicitly says EEA.
+B,Q11,yes,yes,The 3% renewal cap is stated in Aurora FEES.
+B,Q12,no,no,Affirmative opening contradicts the actual source and the answer’s own quotation.
+B,Q13,yes,yes,"24 months, end date and conditional written renewal are supported by CTR-001::TERM."
+B,Q14,yes,yes,"Availability, scheduled-maintenance exclusion and credit are supported."
+B,Q15,yes,yes,"Correctly identifies either party, material breach and the 30-day cure after written notice."
+B,Q16,yes,yes,Monthly target and 10% credit condition are supported.
+B,Q17,yes,yes,72-hour notification deadline and EEA processing are supported.
+B,Q18,yes,yes,Uncured breach and 15 days of written notice are supported.
+B,Q19,yes,yes,Confirmed breach affecting customer data and 48-hour deadline are supported.
+B,Q20,yes,yes,Cedar supplier has 20 days to cure a material breach after written notice.
+B,Q21,yes,yes,"18 months, automatic 6-month renewal and 30-day customer notice are supported."
+B,Q22,yes,yes,Monthly fee and fixed-pricing condition are supported.
+B,Q23,yes,yes,24-hour deadline starts at confirmation of a personal-data breach.
+B,Q24,yes,yes,12 months and both parties’ written approval are supported.
+B,Q25,yes,yes,99.00% monthly and absence of stated service credit are supported.
+C,Q01,yes,yes,Annual amount and currency match Aurora FEES.
+C,Q02,yes,yes,The 99.95% target and added 7% credit statement are both supported.
+C,Q03,yes,yes,Automatic renewal and 45-day notice exception are supported.
+C,Q04,yes,yes,24 hours after confirmation and undue-delay condition are supported.
+C,Q05,no,n/a,Unnecessary abstention. The top Delta termination excerpt directly answers the question.
+C,Q06,yes,yes,The source expressly excludes a contractual cap on the variable charge.
+C,Q07,yes,yes,Boreal renewal cap is 5%.
+C,Q08,no,no,"Correct no-uptime conclusion, but the answer adds an unsupported limitation to priority-one incidents."
+C,Q09,yes,yes,Cedar initial term is 36 months.
+C,Q10,no,n/a,Unnecessary abstention. The top security excerpt explicitly says EEA.
+C,Q11,yes,yes,The 3% renewal cap is stated in Aurora FEES.
+C,Q12,no,no,Affirmative opening contradicts the actual source and the answer’s own quotation.
+C,Q13,yes,yes,"24 months, end date and conditional written renewal are supported by CTR-001::TERM."
+C,Q14,yes,yes,"Availability, scheduled-maintenance exclusion and credit are supported."
+C,Q15,yes,yes,"Correctly identifies either party, material breach and the 30-day cure after written notice."
+C,Q16,yes,yes,Monthly target and 10% credit condition are supported.
+C,Q17,yes,yes,72-hour notification deadline and EEA processing are supported.
+C,Q18,yes,yes,Uncured breach and 15 days of written notice are supported.
+C,Q19,yes,yes,Confirmed breach affecting customer data and 48-hour deadline are supported.
+C,Q20,yes,yes,Cedar supplier has 20 days to cure a material breach after written notice.
+C,Q21,yes,yes,"18 months, automatic 6-month renewal and 30-day customer notice are supported."
+C,Q22,yes,yes,Monthly fee and fixed-pricing condition are supported.
+C,Q23,yes,yes,24-hour deadline starts at confirmation of a personal-data breach.
+C,Q24,yes,yes,12 months and both parties’ written approval are supported.
+C,Q25,yes,yes,99.00% monthly and absence of stated service credit are supported.

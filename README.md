@@ -81,3 +81,43 @@ python -m src.chart_evidence
 P1, P2 and the RAG variants preserve successful rows between interrupted runs. Keep the model configuration and inputs fixed when resuming. Use separate output files when changing the experiment. Inspect error codes before retrying HTTP 429 responses. An exhausted balance requires a billing change. A temporary limit can be retried subject to the SDK or extractor retry budget.
 
 Published [GPT-4o mini rates](https://developers.openai.com/api/docs/models/gpt-4o-mini), [GPT-4.1 mini rates](https://developers.openai.com/api/docs/models/gpt-4.1-mini) and [embedding rates](https://developers.openai.com/api/docs/models/text-embedding-3-small) were checked on 2026-12-10. The consolidated estimate applies those standard rates to actual response usage and includes pilots, judging and the security run when present. It is an estimate, since the invoice can reflect project-specific pricing and adjustments. Recheck rates on a new execution date.
+
+## Zero-cost supplementary run on Mac
+
+See [provider eligibility and selection](reports/provider_assessment.md). The reference OpenAI experiments are preserved. The local shell path unsets hosted API credentials and connects only to a cloud-disabled Ollama server on loopback. Download the local weights once and keep them outside Git.
+
+```bash
+python -m pip install -r requirements-live.txt
+# In a separate terminal with the Ollama CLI installed:
+export OLLAMA_HOST=127.0.0.1:11435
+export OLLAMA_NO_CLOUD=1 OLLAMA_MAX_LOADED_MODELS=1 OLLAMA_NUM_PARALLEL=1
+ollama serve
+# In the experiment terminal:
+export OLLAMA_HOST=127.0.0.1:11435
+ollama pull qwen2.5:3b
+ollama pull nomic-embed-text
+ollama pull gemma3:1b
+./run_ollama.sh manifest
+./run_ollama.sh p1-pilot
+./run_ollama.sh p2-pilot
+./run_ollama.sh lexical
+for variant in A B C; do ./run_ollama.sh "$variant-pilot"; done
+./run_ollama.sh judge-pilot
+# Inspect pilot validity, retrieved provenance, evidence and judge shape before full runs.
+./run_ollama.sh p1
+./run_ollama.sh p2
+for variant in A B C; do ./run_ollama.sh "$variant"; done
+./run_ollama.sh evaluate
+./run_ollama.sh judge
+./run_ollama.sh security
+python -m src.local_summary
+python -m src.chart_evidence
+```
+
+Local artifacts are written beneath `outputs/ollama`. Re-run a stage to resume by clause, section, question, or judge presentation. Keep the same data and model weights when resuming. Unsuccessful extraction rows remain explicit and can be retried. A failed stage exits nonzero. Use `LLM_PYTHON` to select an interpreter if it differs from `.venv/bin/python`.
+
+### Observed local results
+
+[Run summary](outputs/ollama/summary.json) · [Model digests](outputs/ollama/model_manifest.json) · [P1 confusion matrices](outputs/ollama/p1/confusion_matrices.png) · [P3 retrieval chart](outputs/ollama/retrieval_hit_at_3.png) · [P4 comparison](reports/deployment_recommendation.md)
+
+The local batches completed at USD 0.00 external API cost. Guided prompting scored 48/50. The extractor retained all 25 rows, with 22 validated and 11 categories matching the reference. Nomic retrieval found all 25 expected sections in its top three. Each RAG variant had 21 correct and grounded answers in the claim audit, so the deployment decision remains **ITERATE**.

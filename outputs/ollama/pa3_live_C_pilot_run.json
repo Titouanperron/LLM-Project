@@ -1,0 +1,8 @@
+{
+  "questions": 2,
+  "retrieval_hits_at_3": 2,
+  "output": "outputs/pa3_live_C_pilot.jsonl",
+  "mode": "live",
+  "index_ms": 1240.9868329996243,
+  "index_tokens": 816
+}

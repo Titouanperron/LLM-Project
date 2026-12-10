@@ -1,11 +1,11 @@
 """P2–P4 contract lab pipeline. Synthetic contracts only.
 Offline mode validates plumbing and retrieval, NOT model quality.
 """
-import argparse,csv,json,re
+import argparse,csv,json,re,os
 from pathlib import Path
 from collections import Counter
 ROOT=Path(__file__).resolve().parents[1]
-DATA=ROOT/'data'; OUT=ROOT/'outputs';OUT.mkdir(exist_ok=True)
+DATA=ROOT/'data'; OUT=Path(os.environ['LLM_OUTPUT_DIR']) if 'LLM_OUTPUT_DIR' in os.environ else ROOT/'outputs';OUT.mkdir(parents=True,exist_ok=True)
 
 def rows(path):
  with open(path,encoding='utf-8',newline='') as f:return list(csv.DictReader(f))
@@ -58,7 +58,11 @@ def pa4():
    token_f1=round(token_f1(factual,q["expected_short_answer"]),4) if factual is not None else None,
    mode=a["mode"]))
  write_csv(OUT/'pa4_evaluation.csv',report)
- return {'questions':len(report),'retrieval_hit_rate':round(sum(x['retrieval_hit_at_3'] for x in report)/len(report),3),'scored_generation_count':sum(x['exact_match'] is not None for x in report),'output':'outputs/pa4_evaluation.csv','WARNING':'For offline PA3, generation metrics are intentionally blank; cannot invent LLM measurements.'}
+ scored = sum(x['exact_match'] is not None for x in report)
+ return {'questions':len(report),'retrieval_hit_rate':round(sum(x['retrieval_hit_at_3'] for x in report)/len(report),3),
+         'scored_generation_count':scored,'output':str(OUT.relative_to(ROOT) / 'pa4_evaluation.csv') if OUT.is_relative_to(ROOT) else 'pa4_evaluation.csv',
+         'WARNING':'No generated answers were scored.' if not scored else ''}
+
 def write_csv(path,items):
  with path.open('w',newline='',encoding='utf8') as f:
   w=csv.DictWriter(f,fieldnames=list(items[0]));w.writeheader()

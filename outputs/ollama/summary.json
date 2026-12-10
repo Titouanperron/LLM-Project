@@ -1,0 +1,110 @@
+{
+  "p1": [
+    {
+      "variant": "zero_shot",
+      "n": "50",
+      "correct": "38",
+      "accuracy": "0.760",
+      "invalid": "0",
+      "api_errors": "0",
+      "origin": "ollama_local",
+      "mean_ms": 285.48,
+      "p95_ms": 337.0,
+      "input_tokens": 4338,
+      "output_tokens": 146
+    },
+    {
+      "variant": "few_shot",
+      "n": "50",
+      "correct": "45",
+      "accuracy": "0.900",
+      "invalid": "0",
+      "api_errors": "0",
+      "origin": "ollama_local",
+      "mean_ms": 231.46,
+      "p95_ms": 309.0,
+      "input_tokens": 10038,
+      "output_tokens": 144
+    },
+    {
+      "variant": "guided",
+      "n": "50",
+      "correct": "48",
+      "accuracy": "0.960",
+      "invalid": "0",
+      "api_errors": "0",
+      "origin": "ollama_local",
+      "mean_ms": 231.0,
+      "p95_ms": 294.0,
+      "input_tokens": 7838,
+      "output_tokens": 152
+    }
+  ],
+  "p2": {
+    "rows": 25,
+    "status_counts": {
+      "ok": 22,
+      "error": 3
+    },
+    "category_matches": 11,
+    "mean_ms": 6223.46,
+    "p95_ms": 7030.0
+  },
+  "rag": [
+    {
+      "variant": "A",
+      "questions": 25,
+      "generated": 25,
+      "hit_at_3": 23,
+      "em": 0,
+      "f1": 0.3464,
+      "citation_valid": 24,
+      "audited": 25,
+      "correct_grounded": 21,
+      "cost_usd": 0,
+      "mean_ms": 2947.84,
+      "p95_ms": 3735.83
+    },
+    {
+      "variant": "B",
+      "questions": 25,
+      "generated": 25,
+      "hit_at_3": 25,
+      "em": 0,
+      "f1": 0.4313,
+      "citation_valid": 23,
+      "audited": 25,
+      "correct_grounded": 21,
+      "cost_usd": 0,
+      "mean_ms": 4492.15,
+      "p95_ms": 5830.39
+    },
+    {
+      "variant": "C",
+      "questions": 25,
+      "generated": 25,
+      "hit_at_3": 25,
+      "em": 0,
+      "f1": 0.4313,
+      "citation_valid": 23,
+      "audited": 25,
+      "correct_grounded": 21,
+      "cost_usd": 0,
+      "mean_ms": 5330.75,
+      "p95_ms": 6289.29
+    }
+  ],
+  "judge": {
+    "presentations": 10,
+    "comparable_dimension_scores": 57,
+    "mean_absolute_difference": 1.807,
+    "applicability_disagreements": 17,
+    "order_score_changes": 29,
+    "order_applicability_changes": 9
+  },
+  "usage": {
+    "attempts_with_http_response": 334,
+    "successful": 334,
+    "external_api_cost_usd": 0
+  }
+}

@@ -26,12 +26,15 @@ def run(input_rate=None, output_rate=None, embedding_rate=None):
     live_path = OUT / "pa3_live_C.jsonl"
     live = keyed(live_path, ids) if live_path.exists() else {}
     metrics = {r["question_id"]: r for r in rows(OUT / "pa4_evaluation.csv")}
+    audit_path = OUT / "claim_audit.csv"
+    audit = {(r["variant"], r["question_id"]): r for r in rows(audit_path)} if audit_path.exists() else {}
     comparison, evidence, cost = [], [], []
     for q in gold:
         qid, expected = q["question_id"], q["expected_source_id"]
         actual, baseline, semantic = canonical[qid], lexical[qid], live.get(qid)
         retrieved, answer = actual["retrieved_ids"], actual["answer"]
         cited = citation_ids(answer or "")
+        reviewed = audit.get((actual.get("variant"), qid), {})
         has_claim = answer is not None and answer.strip() != "UNKNOWN"
         comparison.append(dict(
             question_id=qid, expected_source_id=expected,
@@ -48,8 +51,10 @@ def run(input_rate=None, output_rate=None, embedding_rate=None):
             cited_ids=cited, retrieved_citation_valid=(bool(cited) and set(cited) <= set(retrieved)) if has_claim else None,
             gold_source_cited=(expected in cited) if has_claim else None,
             exact_match=metrics[qid]["exact_match"], token_f1=metrics[qid]["token_f1"],
-            claim_support="PENDING MANUAL AUDIT" if has_claim else "N/A" if answer is not None else "NOT RUN",
-            factual_correctness="PENDING MANUAL AUDIT" if answer is not None else "NOT RUN",
+            claim_support=reviewed.get("claims_supported",
+                "PENDING MANUAL AUDIT" if has_claim else "N/A" if answer is not None else "NOT RUN"),
+            factual_correctness=reviewed.get("factual_correct", "PENDING MANUAL AUDIT" if answer is not None else "NOT RUN"),
+            audit_note=reviewed.get("audit_note"),
             mode=actual["mode"], error=actual.get("error"),
         ))
     for variant, name in (("A", "lexical + LLM"), ("B", "embedding + LLM"), ("C", "embedding + LLM + guard")):
@@ -79,10 +84,15 @@ def run(input_rate=None, output_rate=None, embedding_rate=None):
                 embedding_rate is not None or not embedding
             ):
                 amount = (inp * input_rate + out * output_rate + embedding * (embedding_rate or 0)) / 1e6
+            checked = [audit.get((variant, r["question_id"])) for r in records]
+            rate = "PENDING MANUAL AUDIT"
+            if all(checked):
+                correct = sum(r["factual_correct"] == "yes" and r["claims_supported"] == "yes" for r in checked)
+                rate = f"{correct}/{len(checked)} correct and grounded"
             costs.update(status="OBSERVED", requests=len(records), errors=errors,
                          mean_ms=sum(timings) / len(timings), p95_ms=timings[math.ceil(0.95 * len(timings)) - 1],
                          indexing_ms=summary["index_ms"], input_tokens=inp, output_tokens=out,
-                         embedding_tokens=embedding, estimated_usd=amount, quality="PENDING MANUAL AUDIT")
+                         embedding_tokens=embedding, estimated_usd=amount, quality=rate)
         cost.append(costs)
 
     write_csv(OUT / "retrieval_comparison.csv", comparison)

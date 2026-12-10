@@ -1,0 +1,4 @@
+variant,configuration,status,requests,errors,mean_ms,p95_ms,indexing_ms,input_tokens,output_tokens,embedding_tokens,estimated_usd,quality,input_usd_per_m,output_usd_per_m,embedding_usd_per_m
+A,lexical + LLM,OBSERVED,25,0,2947.8372534003574,3735.8257910091197,,8462,986,0,0.0,21/25 correct and grounded,0.0,0.0,0.0
+B,embedding + LLM,OBSERVED,25,0,4492.151620041695,5830.393041993375,1308.9010839903494,8354,941,1226,0.0,21/25 correct and grounded,0.0,0.0,0.0
+C,embedding + LLM + guard,OBSERVED,25,0,5330.750554999686,6289.294624992181,1025.1961660105735,8354,941,1226,0.0,21/25 correct and grounded,0.0,0.0,0.0

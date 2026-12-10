@@ -1,0 +1,8 @@
+{
+  "questions": 25,
+  "retrieval_hits_at_3": 25,
+  "output": "outputs/pa3_live_C.jsonl",
+  "mode": "live",
+  "index_ms": 1025.1961660105735,
+  "index_tokens": 816
+}

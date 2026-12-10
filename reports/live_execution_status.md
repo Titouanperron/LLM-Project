@@ -12,3 +12,7 @@ The configured OpenAI project key was loaded from the local environment file. AP
 The [cost summary](../outputs/api_cost_totals.json) estimates **USD 0.00** from observed token usage for these requests. No billing invoice was accessed. The [request ledger](../outputs/api_usage.jsonl) records HTTP response telemetry only. A successful account or models endpoint check does not establish that inference credits are available to the project.
 
 After billing is active for this key, run the preflight and pilots in the [README](../README.md). Live success criteria and final judgment remain pending. The deployment recommendation is still **ITERATE**.
+
+## Later zero-cost run
+
+The preceding table records the historical OpenAI attempt. The supplementary, fully local Ollama run completed on the same canonical data without making any further hosted API requests. For the provider decision and local results, see the [provider assessment](provider_assessment.md), [machine-readable results](../outputs/ollama/summary.json), and [updated deployment evaluation](deployment_recommendation.md).

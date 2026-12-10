@@ -1,0 +1,8 @@
+{
+  "questions": 25,
+  "retrieval_hits_at_3": 23,
+  "output": "outputs/pa3_live_A.jsonl",
+  "mode": "live",
+  "index_ms": null,
+  "index_tokens": null
+}

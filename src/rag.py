@@ -50,7 +50,7 @@ def run_rag(mode="offline", variant="C", limit=None):
     index = None
     index_ms = index_tokens = None
     if mode == "live" and pending:
-        if not os.getenv("OPENAI_API_KEY"):
+        if os.getenv("LLM_BACKEND") != "ollama" and not os.getenv("OPENAI_API_KEY"):
             raise RuntimeError("OPENAI_API_KEY is missing")
         from openai import OpenAIError
         from .provider import client as provider_client
@@ -59,14 +59,16 @@ def run_rag(mode="offline", variant="C", limit=None):
             import faiss
             import numpy as np
 
-            def embed(texts):
+            def embed(texts, task):
+                if os.getenv("LLM_BACKEND") == "ollama" and embed_model == "nomic-embed-text":
+                    texts = [f"search_{task}: {text}" for text in texts]
                 response = client.embeddings.create(model=embed_model, input=texts)
                 vectors = np.array([v.embedding for v in sorted(response.data, key=lambda x: x.index)], dtype="float32")
                 faiss.normalize_L2(vectors)
                 return vectors, response.usage.total_tokens
 
             started = perf_counter()
-            vectors, index_tokens = embed([f"{s['supplier']} {s['section']} {s['text']}" for s in corpus])
+            vectors, index_tokens = embed([f"{s['supplier']} {s['section']} {s['text']}" for s in corpus], "document")
             index = faiss.IndexFlatIP(vectors.shape[1])
             index.add(vectors)
             index_ms = (perf_counter() - started) * 1000
@@ -85,7 +87,7 @@ def run_rag(mode="offline", variant="C", limit=None):
             if index is None:
                 top = rank(question, corpus)
             else:
-                vector, query_tokens = embed([question])
+                vector, query_tokens = embed([question], "query")
                 _, indices = index.search(vector, 3)
                 top = [corpus[i] for i in indices[0] if i >= 0]
         except Exception as exc:
@@ -116,6 +118,7 @@ def run_rag(mode="offline", variant="C", limit=None):
             question_id=q["question_id"], question=question, expected_source_id=q["expected_source_id"],
             retrieved_ids=ids, retrieval_hit_at_3=q["expected_source_id"] in ids,
             answer=answer, raw_answer=raw, mode=mode, variant=variant if mode == "live" else "lexical",
+            backend=os.getenv("LLM_BACKEND", "openai") if mode == "live" else "offline",
             model=model if mode == "live" else None, embed_model=embed_model if index is not None else None,
             guard_status=status, error=error, retrieval_ms=retrieval_ms, generation_ms=generation_ms,
             total_ms=(perf_counter() - started) * 1000, input_tokens=input_tokens,

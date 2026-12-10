@@ -27,3 +27,24 @@ Start the live experiment with zero-shot as the lowest-overhead baseline. Compar
 ## Live status
 
 The live pilot reached the configured OpenAI project on 2026-12-10 and received HTTP 429 `credit_balance_exhausted`. The three-call pilot, 150-call comparison, observed API latency and token comparison remain pending. Python 3.13.15 was used for the offline run. See the run and unit-test logs in `results/pa1/`.
+
+## Supplementary Ollama experiment
+
+Qwen 2.5 3B Q4_K_M ran the three original prompts at temperature 0. A separate three-request pilot returned the expected TERM label for all three variants. Each subsequent batch used the same 50 clause IDs and the same output limit of 24 tokens. All 150 requests completed with valid labels. [Predictions and confusion matrices](../../outputs/ollama/p1/) · [Heatmaps](../../outputs/ollama/p1/confusion_matrices.png)
+
+| Prompt | Correct | Accuracy | Invalid | Evaluated prompt tokens | Mean wall time | p95 wall time |
+|---|---:|---:|---:|---:|---:|---:|
+| Zero-shot | 38/50 | 76% | 0 | 4,338 | 285 ms | 337 ms |
+| Few-shot | 45/50 | 90% | 0 | 10,038 | 231 ms | 309 ms |
+| Guided | 48/50 | 96% | 0 | 7,838 | 231 ms | 294 ms |
+
+Ollama reports evaluated prompt tokens. Prefix reuse and cold loads can affect counts and timings. The order was zero-shot, few-shot, then guided. This was a single run on one Mac.
+
+| Clause | Gold → zero-shot / few-shot / guided | Interpretation |
+|---|---|---|
+| CTR-001::SERVICE_LEVEL::02 | SERVICE LEVEL → FEES / SERVICE LEVEL / SERVICE LEVEL | The zero-shot prediction prioritized the 5% amount over the uptime remedy. |
+| CTR-002::SECURITY::02 | SECURITY → TERMINATION / TERM / TERMINATION | “Primary processing takes place in the EEA” lacks an explicit security keyword. Add a data-residency decision rule and evaluate on new fragments. |
+| CTR-004::SECURITY::01 | SECURITY → TERM / SECURITY / TERMINATION | “Supplier must inform Customer within 24” breaks before “hours” and omits the breach trigger. Classification of isolated fragments is ambiguous. |
+| CTR-004::FEES::02 | FEES → TERM / TERM / FEES | The guided definitions correctly prioritize fixed pricing over the term mentioned in the same clause. |
+
+I would use the guided prompt for this local model on these synthetic contracts. It classified 10 more cases correctly than zero-shot, used fewer evaluated prompt tokens than few-shot, and still needs work on fragmented security obligations. These results do not establish which prompt works best on other models or unseen contracts. External API cost was **USD 0.00**.

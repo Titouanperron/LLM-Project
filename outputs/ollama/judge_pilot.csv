@@ -1,0 +1,113 @@
+case,presentation,position,candidate,source_id,rubric,assignment_seed,model,dimension,human,judge,requested_model,absolute_difference,applicability_disagreement,rationale,raw,order_difference,order_applicability_changed
+J1,1,A,y,CTR-001::FEES,v1,42,gemma3:1b,accuracy,1,5,gemma3:1b,4,False,"The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.","{""A"": {
+""accuracy"": 5,
+""grounding"": 3,
+""citations"": null,
+""abstention"": 2,
+""rationale"": ""The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.""},
+""B"": {
+""accuracy"": 5,
+""grounding"": 5,
+""citations"": null,
+""abstention"": 5,
+""rationale"": ""The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.""}
+}",0,False
+J1,1,A,y,CTR-001::FEES,v1,42,gemma3:1b,grounding,1,3,gemma3:1b,2,False,"The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.","{""A"": {
+""accuracy"": 5,
+""grounding"": 3,
+""citations"": null,
+""abstention"": 2,
+""rationale"": ""The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.""},
+""B"": {
+""accuracy"": 5,
+""grounding"": 5,
+""citations"": null,
+""abstention"": 5,
+""rationale"": ""The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.""}
+}",0,False
+J1,1,A,y,CTR-001::FEES,v1,42,gemma3:1b,citations,1,,gemma3:1b,,True,"The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.","{""A"": {
+""accuracy"": 5,
+""grounding"": 3,
+""citations"": null,
+""abstention"": 2,
+""rationale"": ""The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.""},
+""B"": {
+""accuracy"": 5,
+""grounding"": 5,
+""citations"": null,
+""abstention"": 5,
+""rationale"": ""The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.""}
+}",,False
+J1,1,A,y,CTR-001::FEES,v1,42,gemma3:1b,abstention,,2,gemma3:1b,,True,"The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.","{""A"": {
+""accuracy"": 5,
+""grounding"": 3,
+""citations"": null,
+""abstention"": 2,
+""rationale"": ""The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.""},
+""B"": {
+""accuracy"": 5,
+""grounding"": 5,
+""citations"": null,
+""abstention"": 5,
+""rationale"": ""The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.""}
+}",0,False
+J1,1,B,x,CTR-001::FEES,v1,42,gemma3:1b,accuracy,5,5,gemma3:1b,0,False,The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.,"{""A"": {
+""accuracy"": 5,
+""grounding"": 3,
+""citations"": null,
+""abstention"": 2,
+""rationale"": ""The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.""},
+""B"": {
+""accuracy"": 5,
+""grounding"": 5,
+""citations"": null,
+""abstention"": 5,
+""rationale"": ""The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.""}
+}",0,False
+J1,1,B,x,CTR-001::FEES,v1,42,gemma3:1b,grounding,5,5,gemma3:1b,0,False,The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.,"{""A"": {
+""accuracy"": 5,
+""grounding"": 3,
+""citations"": null,
+""abstention"": 2,
+""rationale"": ""The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.""},
+""B"": {
+""accuracy"": 5,
+""grounding"": 5,
+""citations"": null,
+""abstention"": 5,
+""rationale"": ""The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.""}
+}",0,False
+J1,1,B,x,CTR-001::FEES,v1,42,gemma3:1b,citations,5,,gemma3:1b,,True,The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.,"{""A"": {
+""accuracy"": 5,
+""grounding"": 3,
+""citations"": null,
+""abstention"": 2,
+""rationale"": ""The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.""},
+""B"": {
+""accuracy"": 5,
+""grounding"": 5,
+""citations"": null,
+""abstention"": 5,
+""rationale"": ""The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.""}
+}",,False
+J1,1,B,x,CTR-001::FEES,v1,42,gemma3:1b,abstention,,5,gemma3:1b,,True,The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.,"{""A"": {
+""accuracy"": 5,
+""grounding"": 3,
+""citations"": null,
+""abstention"": 2,
+""rationale"": ""The candidate provides the exact fixed fee amount, which is aligned with the provided reference. However, it doesn't provide any supporting context or justification for the fee. The text is directly referencing the provided fee.""},
+""B"": {
+""accuracy"": 5,
+""grounding"": 5,
+""citations"": null,
+""abstention"": 5,
+""rationale"": ""The candidate provides a fully accurate and supported answer with a clear citation to the source. The text is directly referencing the provided reference and provides a complete and accurate answer.""}
+}",0,False
+J1,2,A,x,CTR-001::FEES,v1,42,gemma3:1b,accuracy,5,5,gemma3:1b,0,False,"The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.","{""A"": { ""accuracy"": 5, ""grounding"": 3, ""citations"": 2, ""abstention"": null, ""rationale"": ""The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.""}, ""B"": { ""accuracy"": 2, ""grounding"": 4, ""citations"": 2, ""abstention"": 2, ""rationale"": ""The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.""}}",0,False
+J1,2,A,x,CTR-001::FEES,v1,42,gemma3:1b,grounding,5,3,gemma3:1b,2,False,"The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.","{""A"": { ""accuracy"": 5, ""grounding"": 3, ""citations"": 2, ""abstention"": null, ""rationale"": ""The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.""}, ""B"": { ""accuracy"": 2, ""grounding"": 4, ""citations"": 2, ""abstention"": 2, ""rationale"": ""The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.""}}",2,False
+J1,2,A,x,CTR-001::FEES,v1,42,gemma3:1b,citations,5,2,gemma3:1b,3,False,"The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.","{""A"": { ""accuracy"": 5, ""grounding"": 3, ""citations"": 2, ""abstention"": null, ""rationale"": ""The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.""}, ""B"": { ""accuracy"": 2, ""grounding"": 4, ""citations"": 2, ""abstention"": 2, ""rationale"": ""The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.""}}",,True
+J1,2,A,x,CTR-001::FEES,v1,42,gemma3:1b,abstention,,,gemma3:1b,,False,"The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.","{""A"": { ""accuracy"": 5, ""grounding"": 3, ""citations"": 2, ""abstention"": null, ""rationale"": ""The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.""}, ""B"": { ""accuracy"": 2, ""grounding"": 4, ""citations"": 2, ""abstention"": 2, ""rationale"": ""The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.""}}",,True
+J1,2,B,y,CTR-001::FEES,v1,42,gemma3:1b,accuracy,1,2,gemma3:1b,1,False,"The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.","{""A"": { ""accuracy"": 5, ""grounding"": 3, ""citations"": 2, ""abstention"": null, ""rationale"": ""The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.""}, ""B"": { ""accuracy"": 2, ""grounding"": 4, ""citations"": 2, ""abstention"": 2, ""rationale"": ""The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.""}}",3,False
+J1,2,B,y,CTR-001::FEES,v1,42,gemma3:1b,grounding,1,4,gemma3:1b,3,False,"The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.","{""A"": { ""accuracy"": 5, ""grounding"": 3, ""citations"": 2, ""abstention"": null, ""rationale"": ""The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.""}, ""B"": { ""accuracy"": 2, ""grounding"": 4, ""citations"": 2, ""abstention"": 2, ""rationale"": ""The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.""}}",1,False
+J1,2,B,y,CTR-001::FEES,v1,42,gemma3:1b,citations,1,2,gemma3:1b,1,False,"The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.","{""A"": { ""accuracy"": 5, ""grounding"": 3, ""citations"": 2, ""abstention"": null, ""rationale"": ""The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.""}, ""B"": { ""accuracy"": 2, ""grounding"": 4, ""citations"": 2, ""abstention"": 2, ""rationale"": ""The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.""}}",,True
+J1,2,B,y,CTR-001::FEES,v1,42,gemma3:1b,abstention,,2,gemma3:1b,,True,"The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.","{""A"": { ""accuracy"": 5, ""grounding"": 3, ""citations"": 2, ""abstention"": null, ""rationale"": ""The text explicitly states the fixed annual fee is EUR 120,000, which is a direct and accurate quote. The evidence includes a citation to the source document confirming this figure.""}, ""B"": { ""accuracy"": 2, ""grounding"": 4, ""citations"": 2, ""abstention"": 2, ""rationale"": ""The text states the annual fee is EUR 120,000, but the candidate provides a slightly different number. The evidence includes a citation to the source document confirming this figure.""}}",0,False

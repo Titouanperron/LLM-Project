@@ -1,0 +1,2 @@
+clause_id,contract_id,source_id,gold_label,predicted_label,raw_response,status,origin,variant,model,input_tokens,output_tokens,latency_ms,run_timestamp
+CTR-001::TERM::01,CTR-001,CTR-001::TERM,TERM,TERM,TERM,ok,ollama_local,zero_shot,qwen2.5:3b,96,2,5476,2026-12-10T20:24:16.193025+00:00

@@ -18,8 +18,12 @@ def save(fig, path):
     plt.close(fig)
 
 def draw_p1(root):
-    for directory, label in (("pa1", "Offline keyword baseline"), ("live", "Live prompt comparison")):
-        path = root / "results" / directory
+    paths = (
+        (root / "results" / "pa1", "Offline keyword baseline"),
+        (root / "results" / "live", "Live prompt comparison"),
+        (OUT / "ollama" / "p1", "Ollama · Qwen 2.5 3B"),
+    )
+    for path, label in paths:
         if not (path / "comparison.csv").exists():
             continue
         variants = ("zero_shot", "few_shot", "guided")
@@ -41,12 +45,12 @@ def draw_p1(root):
         axes[0].set_ylabel("Reference label")
         save(figure, path / "confusion_matrices.png")
 
-def draw_p3():
-    records = load(OUT / "retrieval_comparison.csv")
+def draw_p3(directory=OUT):
+    records = load(directory / "retrieval_comparison.csv")
     samples = [("Lexical", records, "lexical_hit")]
     live = [r for r in records if r["live_status"] == "ran"]
     if len(live) == len(records):
-        samples.append(("Embeddings", live, "live_hit"))
+        samples.append(("Nomic embeddings" if directory.name == "ollama" else "Embeddings", live, "live_hit"))
     fig, axis = plt.subplots(figsize=(6, 2.8), layout="constrained")
     y = range(len(samples))
     totals = [sum(r[key] == "True" for r in data) for _, data, key in samples]
@@ -57,7 +61,7 @@ def draw_p3():
     for pos, count in zip(y, totals):
         axis.text(count - 0.4, pos, f"{count}/{len(records)}", ha="right", va="center", color="white")
     axis.set_title("P3 · Retrieval hit@3")
-    save(fig, OUT / "retrieval_hit_at_3.png")
+    save(fig, directory / "retrieval_hit_at_3.png")
 
 def draw_p4():
     import json
@@ -76,10 +80,37 @@ def draw_p4():
              title="P4 · Standalone simulation", xlim=(0.0075, 0.037), ylim=(0.74, 1.06))
     save(fig, OUT / "fixture_tradeoffs.png")
 
+def draw_local_rag():
+    import json
+    local = OUT / "ollama"
+    report = local / "summary.json"
+    if not report.exists():
+        return
+    variants = [row for row in json.loads(report.read_text())["rag"] if row["generated"] == 25]
+    if not variants:
+        return
+    audited = all(row["audited"] == 25 for row in variants)
+    metric = "correct_grounded" if audited else "hit_at_3"
+    fig, axis = plt.subplots(figsize=(6, 3.8), layout="constrained")
+    for index, row in enumerate(variants):
+        x, y = row["p95_ms"] / 1000, row[metric]
+        axis.scatter(x, y, color="#215d78")
+        axis.annotate(f'Variant {row["variant"]}', (x, y),
+                      xytext=(5, 7 if index % 2 == 0 else -15), textcoords="offset points")
+    axis.set(title="P4 · Local Ollama variants at USD 0 API cost", xlabel="p95 wall time per question (s)",
+             ylabel="Correct and grounded out of 25" if audited else "Expected source in top 3 out of 25",
+             ylim=(0, 27))
+    axis.margins(x=.2)
+    save(fig, local / "rag_tradeoffs.png")
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--p1", type=Path, default=Path("p1"))
     args = parser.parse_args()
     draw_p1(args.p1)
     draw_p3()
+    local = OUT / "ollama"
+    if (local / "retrieval_comparison.csv").exists():
+        draw_p3(local)
     draw_p4()
+    draw_local_rag()
