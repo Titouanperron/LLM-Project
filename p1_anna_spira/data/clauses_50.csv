@@ -1,0 +1,51 @@
+clause_id,contract_id,supplier,section,clause_text,source_id,source_file
+CTR-001::TERM::01,CTR-001,Aurora Cloud Systems,TERM,"The initial term is 24 months, ending 2027-12-31.",CTR-001::TERM,CTR-001_Aurora_Cloud.txt
+CTR-001::TERM::02,CTR-001,Aurora Cloud Systems,TERM,Renewal is not automatic; renewal requires written agreement 60 days in advance.,CTR-001::TERM,CTR-001_Aurora_Cloud.txt
+CTR-001::FEES::01,CTR-001,Aurora Cloud Systems,FEES,"Fixed annual fee EUR 120,000, billed quarterly in advance.",CTR-001::FEES,CTR-001_Aurora_Cloud.txt
+CTR-001::FEES::02,CTR-001,Aurora Cloud Systems,FEES,The annual price may increase at renewal by at most 3%.,CTR-001::FEES,CTR-001_Aurora_Cloud.txt
+CTR-001::SERVICE_LEVEL::01,CTR-001,Aurora Cloud Systems,SERVICE LEVEL,"Monthly availability target is 99.90%, excluding scheduled maintenance.",CTR-001::SERVICE_LEVEL,CTR-001_Aurora_Cloud.txt
+CTR-001::SERVICE_LEVEL::02,CTR-001,Aurora Cloud Systems,SERVICE LEVEL,Service credit is 5% of the monthly fee when availability falls below 99.90%.,CTR-001::SERVICE_LEVEL,CTR-001_Aurora_Cloud.txt
+CTR-001::SECURITY::01,CTR-001,Aurora Cloud Systems,SECURITY,Supplier must notify Customer of confirmed personal-data breaches without undue delay and in any event within 24 hours after confirmation.,CTR-001::SECURITY,CTR-001_Aurora_Cloud.txt
+CTR-001::SECURITY::02,CTR-001,Aurora Cloud Systems,SECURITY,Data is hosted within the European Economic Area.,CTR-001::SECURITY,CTR-001_Aurora_Cloud.txt
+CTR-001::TERMINATION::01,CTR-001,Aurora Cloud Systems,TERMINATION,Either party may terminate for material breach if,CTR-001::TERMINATION,CTR-001_Aurora_Cloud.txt
+CTR-001::TERMINATION::02,CTR-001,Aurora Cloud Systems,TERMINATION,not cured within 30 days following written notice.,CTR-001::TERMINATION,CTR-001_Aurora_Cloud.txt
+CTR-002::TERM::01,CTR-002,Boreal Analytics Ltd,TERM,The agreement runs for 12 months and renews automatically for,CTR-002::TERM,CTR-002_Boreal_Analytics.txt
+CTR-002::TERM::02,CTR-002,Boreal Analytics Ltd,TERM,consecutive 12-month periods unless a party gives 45 days' written notice.,CTR-002::TERM,CTR-002_Boreal_Analytics.txt
+CTR-002::FEES::01,CTR-002,Boreal Analytics Ltd,FEES,"Annual subscription EUR 78,000, payable annually.",CTR-002::FEES,CTR-002_Boreal_Analytics.txt
+CTR-002::FEES::02,CTR-002,Boreal Analytics Ltd,FEES,Annual renewals are subject to a price increase capped at 5%.,CTR-002::FEES,CTR-002_Boreal_Analytics.txt
+CTR-002::SERVICE_LEVEL::01,CTR-002,Boreal Analytics Ltd,SERVICE LEVEL,Availability target 99.50% each calendar month.,CTR-002::SERVICE_LEVEL,CTR-002_Boreal_Analytics.txt
+CTR-002::SERVICE_LEVEL::02,CTR-002,Boreal Analytics Ltd,SERVICE LEVEL,A 10% monthly service credit applies if availability is below 99.50%.,CTR-002::SERVICE_LEVEL,CTR-002_Boreal_Analytics.txt
+CTR-002::SECURITY::01,CTR-002,Boreal Analytics Ltd,SECURITY,Confirmed security incidents affecting Customer data must be notified within 72 hours after confirmation.,CTR-002::SECURITY,CTR-002_Boreal_Analytics.txt
+CTR-002::SECURITY::02,CTR-002,Boreal Analytics Ltd,SECURITY,Primary processing takes place in the EEA.,CTR-002::SECURITY,CTR-002_Boreal_Analytics.txt
+CTR-002::TERMINATION::01,CTR-002,Boreal Analytics Ltd,TERMINATION,Customer may terminate for uncured material,CTR-002::TERMINATION,CTR-002_Boreal_Analytics.txt
+CTR-002::TERMINATION::02,CTR-002,Boreal Analytics Ltd,TERMINATION,breach following 15 days' written notice.,CTR-002::TERMINATION,CTR-002_Boreal_Analytics.txt
+CTR-003::TERM::01,CTR-003,Cedar Networks GmbH,TERM,Initial term 36 months.,CTR-003::TERM,CTR-003_Cedar_Networks.txt
+CTR-003::TERM::02,CTR-003,Cedar Networks GmbH,TERM,The contract expires at the end of the term unless renewed by mutual written consent.,CTR-003::TERM,CTR-003_Cedar_Networks.txt
+CTR-003::FEES::01,CTR-003,Cedar Networks GmbH,FEES,"Annual base fee EUR 95,000; additional sites cost EUR 2,000 each per year.",CTR-003::FEES,CTR-003_Cedar_Networks.txt
+CTR-003::FEES::02,CTR-003,Cedar Networks GmbH,FEES,No explicit annual escalation cap is included.,CTR-003::FEES,CTR-003_Cedar_Networks.txt
+CTR-003::SERVICE_LEVEL::01,CTR-003,Cedar Networks GmbH,SERVICE LEVEL,Availability target 99.95% monthly.,CTR-003::SERVICE_LEVEL,CTR-003_Cedar_Networks.txt
+CTR-003::SERVICE_LEVEL::02,CTR-003,Cedar Networks GmbH,SERVICE LEVEL,"If availability drops below 99.95%, Customer receives a 7% credit on the affected month's fee.",CTR-003::SERVICE_LEVEL,CTR-003_Cedar_Networks.txt
+CTR-003::SECURITY::01,CTR-003,Cedar Networks GmbH,SECURITY,Supplier will notify a confirmed breach affecting,CTR-003::SECURITY,CTR-003_Cedar_Networks.txt
+CTR-003::SECURITY::02,CTR-003,Cedar Networks GmbH,SECURITY,Customer data within 48 hours of confirmation.,CTR-003::SECURITY,CTR-003_Cedar_Networks.txt
+CTR-003::TERMINATION::01,CTR-003,Cedar Networks GmbH,TERMINATION,Supplier has 20 days to cure,CTR-003::TERMINATION,CTR-003_Cedar_Networks.txt
+CTR-003::TERMINATION::02,CTR-003,Cedar Networks GmbH,TERMINATION,a material breach after receiving written notice.,CTR-003::TERMINATION,CTR-003_Cedar_Networks.txt
+CTR-004::TERM::01,CTR-004,Delta Support Services,TERM,The term is 18 months and renews automatically,CTR-004::TERM,CTR-004_Delta_Support.txt
+CTR-004::TERM::02,CTR-004,Delta Support Services,TERM,for 6 months unless Customer gives 30 days' notice.,CTR-004::TERM,CTR-004_Delta_Support.txt
+CTR-004::FEES::01,CTR-004,Delta Support Services,FEES,"Monthly fixed fee EUR 6,500.",CTR-004::FEES,CTR-004_Delta_Support.txt
+CTR-004::FEES::02,CTR-004,Delta Support Services,FEES,Pricing is fixed during the initial term.,CTR-004::FEES,CTR-004_Delta_Support.txt
+CTR-004::SERVICE_LEVEL::01,CTR-004,Delta Support Services,SERVICE LEVEL,Priority-one incidents require an initial response within 30 minutes.,CTR-004::SERVICE_LEVEL,CTR-004_Delta_Support.txt
+CTR-004::SERVICE_LEVEL::02,CTR-004,Delta Support Services,SERVICE LEVEL,No monthly uptime commitment is defined.,CTR-004::SERVICE_LEVEL,CTR-004_Delta_Support.txt
+CTR-004::SECURITY::01,CTR-004,Delta Support Services,SECURITY,Supplier must inform Customer within 24,CTR-004::SECURITY,CTR-004_Delta_Support.txt
+CTR-004::SECURITY::02,CTR-004,Delta Support Services,SECURITY,hours of confirming a personal-data breach.,CTR-004::SECURITY,CTR-004_Delta_Support.txt
+CTR-004::TERMINATION::01,CTR-004,Delta Support Services,TERMINATION,Customer may terminate for convenience on 60,CTR-004::TERMINATION,CTR-004_Delta_Support.txt
+CTR-004::TERMINATION::02,CTR-004,Delta Support Services,TERMINATION,"days' notice, subject to a one-month exit fee.",CTR-004::TERMINATION,CTR-004_Delta_Support.txt
+CTR-005::TERM::01,CTR-005,Evergreen AI Solutions,TERM,The initial term is 12 months;,CTR-005::TERM,CTR-005_Evergreen_AI.txt
+CTR-005::TERM::02,CTR-005,Evergreen AI Solutions,TERM,extension requires written approval by both parties.,CTR-005::TERM,CTR-005_Evergreen_AI.txt
+CTR-005::FEES::01,CTR-005,Evergreen AI Solutions,FEES,"Base platform fee EUR 42,000 per year, plus EUR 0.04 per processed page.",CTR-005::FEES,CTR-005_Evergreen_AI.txt
+CTR-005::FEES::02,CTR-005,Evergreen AI Solutions,FEES,No contractual cap on variable charges.,CTR-005::FEES,CTR-005_Evergreen_AI.txt
+CTR-005::SERVICE_LEVEL::01,CTR-005,Evergreen AI Solutions,SERVICE LEVEL,Availability target 99.00% monthly.,CTR-005::SERVICE_LEVEL,CTR-005_Evergreen_AI.txt
+CTR-005::SERVICE_LEVEL::02,CTR-005,Evergreen AI Solutions,SERVICE LEVEL,No service-credit remedy is stated.,CTR-005::SERVICE_LEVEL,CTR-005_Evergreen_AI.txt
+CTR-005::SECURITY::01,CTR-005,Evergreen AI Solutions,SECURITY,Data processing must remain in the EEA.,CTR-005::SECURITY,CTR-005_Evergreen_AI.txt
+CTR-005::SECURITY::02,CTR-005,Evergreen AI Solutions,SECURITY,Supplier must notify confirmed data breaches within 36 hours.,CTR-005::SECURITY,CTR-005_Evergreen_AI.txt
+CTR-005::TERMINATION::01,CTR-005,Evergreen AI Solutions,TERMINATION,A material breach may be,CTR-005::TERMINATION,CTR-005_Evergreen_AI.txt
+CTR-005::TERMINATION::02,CTR-005,Evergreen AI Solutions,TERMINATION,terminated after 30 days' cure period.,CTR-005::TERMINATION,CTR-005_Evergreen_AI.txt

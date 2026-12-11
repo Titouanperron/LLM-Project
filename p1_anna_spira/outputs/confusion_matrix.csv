@@ -1,0 +1,16 @@
+strategy,true_section,pred_TERM,pred_FEES,pred_SERVICE LEVEL,pred_SECURITY,pred_TERMINATION,pred_INVALID
+zero,TERM,10,0,0,0,0,0
+zero,FEES,0,10,0,0,0,0
+zero,SERVICE LEVEL,0,0,10,0,0,0
+zero,SECURITY,0,0,2,8,0,0
+zero,TERMINATION,0,0,0,0,10,0
+few,TERM,10,0,0,0,0,0
+few,FEES,0,10,0,0,0,0
+few,SERVICE LEVEL,0,0,10,0,0,0
+few,SECURITY,0,0,0,10,0,0
+few,TERMINATION,0,0,0,0,10,0
+reasoning,TERM,10,0,0,0,0,0
+reasoning,FEES,0,10,0,0,0,0
+reasoning,SERVICE LEVEL,0,0,10,0,0,0
+reasoning,SECURITY,0,0,0,10,0,0
+reasoning,TERMINATION,0,0,0,0,10,0

@@ -1,0 +1,51 @@
+clause_id,contract_id,true_section,predicted_section,raw_output,strategy,origin,provider,model,temperature,prompt_version,latency_ms,input_tokens,output_tokens,is_few_shot_example
+CTR-001::TERM::01,CTR-001,TERM,TERM,TERM,few,api,claude_cli,haiku,cli_default,pa1-v1,2001,789,5,False
+CTR-001::TERM::02,CTR-001,TERM,TERM,TERM,few,api,claude_cli,haiku,cli_default,pa1-v1,1817,796,5,False
+CTR-001::FEES::01,CTR-001,FEES,FEES,FEES,few,api,claude_cli,haiku,cli_default,pa1-v1,1905,795,5,False
+CTR-001::FEES::02,CTR-001,FEES,FEES,FEES,few,api,claude_cli,haiku,cli_default,pa1-v1,1734,787,5,False
+CTR-001::SERVICE_LEVEL::01,CTR-001,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,few,api,claude_cli,haiku,cli_default,pa1-v1,2294,795,12,False
+CTR-001::SERVICE_LEVEL::02,CTR-001,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,few,api,claude_cli,haiku,cli_default,pa1-v1,1751,796,12,True
+CTR-001::SECURITY::01,CTR-001,SECURITY,SECURITY,SECURITY,few,api,claude_cli,haiku,cli_default,pa1-v1,1901,812,7,False
+CTR-001::SECURITY::02,CTR-001,SECURITY,SECURITY,SECURITY,few,api,claude_cli,haiku,cli_default,pa1-v1,1736,784,7,False
+CTR-001::TERMINATION::01,CTR-001,TERMINATION,TERMINATION,TERMINATION,few,api,claude_cli,haiku,cli_default,pa1-v1,1751,781,8,False
+CTR-001::TERMINATION::02,CTR-001,TERMINATION,TERMINATION,TERMINATION,few,api,claude_cli,haiku,cli_default,pa1-v1,1902,782,8,False
+CTR-002::TERM::01,CTR-002,TERM,TERM,TERM,few,api,claude_cli,haiku,cli_default,pa1-v1,1861,787,5,False
+CTR-002::TERM::02,CTR-002,TERM,TERM,TERM,few,api,claude_cli,haiku,cli_default,pa1-v1,1689,794,5,False
+CTR-002::FEES::01,CTR-002,FEES,FEES,FEES,few,api,claude_cli,haiku,cli_default,pa1-v1,1679,788,5,False
+CTR-002::FEES::02,CTR-002,FEES,FEES,FEES,few,api,claude_cli,haiku,cli_default,pa1-v1,1694,790,5,False
+CTR-002::SERVICE_LEVEL::01,CTR-002,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,few,api,claude_cli,haiku,cli_default,pa1-v1,1780,784,12,False
+CTR-002::SERVICE_LEVEL::02,CTR-002,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,few,api,claude_cli,haiku,cli_default,pa1-v1,1772,792,12,False
+CTR-002::SECURITY::01,CTR-002,SECURITY,SECURITY,SECURITY,few,api,claude_cli,haiku,cli_default,pa1-v1,1677,801,7,False
+CTR-002::SECURITY::02,CTR-002,SECURITY,SECURITY,SECURITY,few,api,claude_cli,haiku,cli_default,pa1-v1,1849,783,7,False
+CTR-002::TERMINATION::01,CTR-002,TERMINATION,TERMINATION,TERMINATION,few,api,claude_cli,haiku,cli_default,pa1-v1,1744,781,8,False
+CTR-002::TERMINATION::02,CTR-002,TERMINATION,TERMINATION,TERMINATION,few,api,claude_cli,haiku,cli_default,pa1-v1,2710,781,8,False
+CTR-003::TERM::01,CTR-003,TERM,TERM,TERM,few,api,claude_cli,haiku,cli_default,pa1-v1,1850,778,5,False
+CTR-003::TERM::02,CTR-003,TERM,TERM,TERM,few,api,claude_cli,haiku,cli_default,pa1-v1,1654,793,5,False
+CTR-003::FEES::01,CTR-003,FEES,FEES,FEES,few,api,claude_cli,haiku,cli_default,pa1-v1,1940,801,5,False
+CTR-003::FEES::02,CTR-003,FEES,FEES,FEES,few,api,claude_cli,haiku,cli_default,pa1-v1,1736,783,5,False
+CTR-003::SERVICE_LEVEL::01,CTR-003,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,few,api,claude_cli,haiku,cli_default,pa1-v1,1817,782,12,False
+CTR-003::SERVICE_LEVEL::02,CTR-003,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,few,api,claude_cli,haiku,cli_default,pa1-v1,1763,801,12,False
+CTR-003::SECURITY::01,CTR-003,SECURITY,SECURITY,SECURITY,few,api,claude_cli,haiku,cli_default,pa1-v1,1691,786,7,False
+CTR-003::SECURITY::02,CTR-003,SECURITY,SECURITY,SECURITY,few,api,claude_cli,haiku,cli_default,pa1-v1,1648,785,7,False
+CTR-003::TERMINATION::01,CTR-003,TERMINATION,TERMINATION,TERMINATION,few,api,claude_cli,haiku,cli_default,pa1-v1,1625,781,8,False
+CTR-003::TERMINATION::02,CTR-003,TERMINATION,TERMINATION,TERMINATION,few,api,claude_cli,haiku,cli_default,pa1-v1,1743,781,8,False
+CTR-004::TERM::01,CTR-004,TERM,TERM,TERM,few,api,claude_cli,haiku,cli_default,pa1-v1,1737,782,5,False
+CTR-004::TERM::02,CTR-004,TERM,TERM,TERM,few,api,claude_cli,haiku,cli_default,pa1-v1,1764,789,5,False
+CTR-004::FEES::01,CTR-004,FEES,FEES,FEES,few,api,claude_cli,haiku,cli_default,pa1-v1,1927,786,5,False
+CTR-004::FEES::02,CTR-004,FEES,FEES,FEES,few,api,claude_cli,haiku,cli_default,pa1-v1,1742,783,5,False
+CTR-004::SERVICE_LEVEL::01,CTR-004,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,few,api,claude_cli,haiku,cli_default,pa1-v1,1678,790,12,False
+CTR-004::SERVICE_LEVEL::02,CTR-004,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,few,api,claude_cli,haiku,cli_default,pa1-v1,1615,783,12,False
+CTR-004::SECURITY::01,CTR-004,SECURITY,SECURITY,SECURITY,few,api,claude_cli,haiku,cli_default,pa1-v1,1745,782,7,False
+CTR-004::SECURITY::02,CTR-004,SECURITY,SECURITY,SECURITY,few,api,claude_cli,haiku,cli_default,pa1-v1,1658,783,7,False
+CTR-004::TERMINATION::01,CTR-004,TERMINATION,TERMINATION,TERMINATION,few,api,claude_cli,haiku,cli_default,pa1-v1,1711,783,8,False
+CTR-004::TERMINATION::02,CTR-004,TERMINATION,TERMINATION,TERMINATION,few,api,claude_cli,haiku,cli_default,pa1-v1,1710,786,8,True
+CTR-005::TERM::01,CTR-005,TERM,TERM,TERM,few,api,claude_cli,haiku,cli_default,pa1-v1,1691,779,5,False
+CTR-005::TERM::02,CTR-005,TERM,TERM,TERM,few,api,claude_cli,haiku,cli_default,pa1-v1,1776,781,5,False
+CTR-005::FEES::01,CTR-005,FEES,FEES,FEES,few,api,claude_cli,haiku,cli_default,pa1-v1,2230,801,5,False
+CTR-005::FEES::02,CTR-005,FEES,FEES,FEES,few,api,claude_cli,haiku,cli_default,pa1-v1,1621,781,5,False
+CTR-005::SERVICE_LEVEL::01,CTR-005,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,few,api,claude_cli,haiku,cli_default,pa1-v1,1605,782,12,False
+CTR-005::SERVICE_LEVEL::02,CTR-005,SERVICE LEVEL,SERVICE LEVEL,SERVICE LEVEL,few,api,claude_cli,haiku,cli_default,pa1-v1,1765,781,12,False
+CTR-005::SECURITY::01,CTR-005,SECURITY,SECURITY,SECURITY,few,api,claude_cli,haiku,cli_default,pa1-v1,1756,782,7,False
+CTR-005::SECURITY::02,CTR-005,SECURITY,SECURITY,SECURITY,few,api,claude_cli,haiku,cli_default,pa1-v1,1679,791,7,False
+CTR-005::TERMINATION::01,CTR-005,TERMINATION,TERMINATION,TERMINATION,few,api,claude_cli,haiku,cli_default,pa1-v1,1725,775,8,False
+CTR-005::TERMINATION::02,CTR-005,TERMINATION,TERMINATION,TERMINATION,few,api,claude_cli,haiku,cli_default,pa1-v1,1688,782,8,False

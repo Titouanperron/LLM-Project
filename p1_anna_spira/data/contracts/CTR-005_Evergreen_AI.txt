@@ -1,0 +1,6 @@
+CONTRACT ID: CTR-005. Supplier: Evergreen AI Solutions. Service: AI document extraction. Effective date: 2026-04-01.
+SECTION 1 — TERM. The initial term is 12 months; extension requires written approval by both parties.
+SECTION 2 — FEES. Base platform fee EUR 42,000 per year, plus EUR 0.04 per processed page. No contractual cap on variable charges.
+SECTION 3 — SERVICE LEVEL. Availability target 99.00% monthly. No service-credit remedy is stated.
+SECTION 4 — SECURITY. Data processing must remain in the EEA. Supplier must notify confirmed data breaches within 36 hours.
+SECTION 5 — TERMINATION. A material breach may be terminated after 30 days' cure period.

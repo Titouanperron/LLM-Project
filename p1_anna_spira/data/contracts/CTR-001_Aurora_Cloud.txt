@@ -1,0 +1,6 @@
+CONTRACT ID: CTR-001. Supplier: Aurora Cloud Systems. Service: managed cloud hosting. Effective date: 2026-01-01.
+SECTION 1 — TERM. The initial term is 24 months, ending 2027-12-31. Renewal is not automatic; renewal requires written agreement 60 days in advance.
+SECTION 2 — FEES. Fixed annual fee EUR 120,000, billed quarterly in advance. The annual price may increase at renewal by at most 3%.
+SECTION 3 — SERVICE LEVEL. Monthly availability target is 99.90%, excluding scheduled maintenance. Service credit is 5% of the monthly fee when availability falls below 99.90%.
+SECTION 4 — SECURITY. Supplier must notify Customer of confirmed personal-data breaches without undue delay and in any event within 24 hours after confirmation. Data is hosted within the European Economic Area.
+SECTION 5 — TERMINATION. Either party may terminate for material breach if not cured within 30 days following written notice.
