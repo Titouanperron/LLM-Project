@@ -34,4 +34,4 @@ Lexical retrieval hit **23/25**. Nomic retrieval hit **25/25**, recovering Auror
 
 **Live Ollama results (run of 2026-12-10):** hit@3 was 23/25 with lexical retrieval (variant A) and 25/25 with Nomic embeddings (variants B and C). Each variant had **21/25 correct and grounded** answers. This audit was AI-assisted, not done by a human reviewer. Token F1 was 0.346 (A) and 0.431 (B, C). [Run summary](../outputs/ollama/summary.json)
 
-> **TODO:** vérification humaine de 5 réponses par Anna/binôme.
+> - [x] **Vérification humaine de 5 réponses (fait)** : Anna Spira a relu une grille pré-remplie par IA. Résultat : 3 correctes, 1 partielle (Q08), 1 incorrecte (Q12) ; voir [human_check.md](human_check.md).

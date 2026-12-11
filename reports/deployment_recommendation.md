@@ -2,9 +2,11 @@
 
 ## Local Ollama evidence and decision (primary result, run of 2026-12-10)
 
-**ITERATE.** Nomic retrieval meets the retrieval gate. All three variants achieved **21/25 (84%) correct and grounded** in an AI-assisted claim-by-claim comparison with the retrieved excerpts (audit drafted with an AI assistant, not by a human reviewer). This is below the proposed 90% gate. A human reviewer has not independently approved the results.
+**ITERATE.** Nomic retrieval meets the retrieval gate. All three variants achieved **21/25 (84%) correct and grounded** in an AI-assisted claim-by-claim comparison with the retrieved excerpts (audit drafted with an AI assistant, not by a human reviewer). This is below the proposed 90% gate. A human has checked only 5 of the 25 answers (below); the full results have not been independently approved by a human reviewer.
 
-> **TODO:** vérification humaine de 5 réponses par Anna/binôme (comparer la réponse, la citation et l'extrait source dans [variant_evidence.csv](../outputs/ollama/variant_evidence.csv), puis noter l'accord ou le désaccord avec l'audit IA). External API cost was USD 0.00.
+> - [x] **Vérification humaine de 5 réponses (fait, 2026-12-11)** : Anna Spira a relu une grille pré-remplie par IA ([human_check.md](human_check.md)). Sur Q02, Q06, Q21, Q12 et Q08 (variante B, identique à C), le score humain est 3 correctes, 1 partielle (Q08) et 1 incorrecte (Q12). Le verdict « correcte » rejoint l'audit IA sur 4 réponses ; pour Q08, l'humain met *partielle* et l'audit *incorrecte*. Ce contrôle porte sur 5 réponses sur 25 et ne mesure pas un taux d'accord indépendant.
+
+External API cost was USD 0.00.
 
 | Variant | Expected source in top 3 | Correct and grounded | Normalized EM / token F1 | Valid retrieved citation | Mean / p95 per question |
 |---|---:|---:|---:|---:|---:|
