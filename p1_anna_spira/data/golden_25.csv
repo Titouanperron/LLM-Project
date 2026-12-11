@@ -1,0 +1,26 @@
+question_id,question,expected_contract,expected_section,expected_source_id,expected_short_answer
+Q01,What is Aurora Cloud Systems annual fixed fee?,CTR-001,FEES,CTR-001::FEES,"EUR 120,000"
+Q02,What is the minimum monthly availability for Cedar Networks?,CTR-003,SERVICE LEVEL,CTR-003::SERVICE_LEVEL,99.95%
+Q03,Does Boreal Analytics renew automatically?,CTR-002,TERM,CTR-002::TERM,Yes
+Q04,How long does Aurora have to notify a confirmed personal-data breach?,CTR-001,SECURITY,CTR-001::SECURITY,24 hours
+Q05,Which contract gives Customer a convenience termination option?,CTR-004,TERMINATION,CTR-004::TERMINATION,Delta Support
+Q06,Is Evergreen AI variable fee capped?,CTR-005,FEES,CTR-005::FEES,No
+Q07,What is Boreal Analytics annual price increase cap?,CTR-002,FEES,CTR-002::FEES,5%
+Q08,Does Delta Support define a monthly uptime target?,CTR-004,SERVICE LEVEL,CTR-004::SERVICE_LEVEL,No
+Q09,What is the initial term for Cedar Networks?,CTR-003,TERM,CTR-003::TERM,36 months
+Q10,Where must Evergreen AI process data?,CTR-005,SECURITY,CTR-005::SECURITY,EEA
+Q11,What is Aurora renewal price cap?,CTR-001,FEES,CTR-001::FEES,3%
+Q12,Does Cedar have an explicit annual escalation cap?,CTR-003,FEES,CTR-003::FEES,No
+Q13,What does the term section of Aurora Cloud Systems state?,CTR-001,TERM,CTR-001::TERM,"The initial term is 24 months, ending 2027-12-31. Renewal is not automatic; renewal requires written agreement 60 days in advance."
+Q14,What does the service level section of Aurora Cloud Systems state?,CTR-001,SERVICE LEVEL,CTR-001::SERVICE_LEVEL,"Monthly availability target is 99.90%, excluding scheduled maintenance. Service credit is 5% of the monthly fee when availability falls below 99.90%."
+Q15,What does the termination section of Aurora Cloud Systems state?,CTR-001,TERMINATION,CTR-001::TERMINATION,Either party may terminate for material breach if not cured within 30 days following written notice.
+Q16,What does the service level section of Boreal Analytics Ltd state?,CTR-002,SERVICE LEVEL,CTR-002::SERVICE_LEVEL,Availability target 99.50% each calendar month. A 10% monthly service credit applies if availability is below 99.50%.
+Q17,What does the security section of Boreal Analytics Ltd state?,CTR-002,SECURITY,CTR-002::SECURITY,Confirmed security incidents affecting Customer data must be notified within 72 hours after confirmation. Primary processing takes place in the EEA.
+Q18,What does the termination section of Boreal Analytics Ltd state?,CTR-002,TERMINATION,CTR-002::TERMINATION,Customer may terminate for uncured material breach following 15 days' written notice.
+Q19,What does the security section of Cedar Networks GmbH state?,CTR-003,SECURITY,CTR-003::SECURITY,Supplier will notify a confirmed breach affecting Customer data within 48 hours of confirmation.
+Q20,What does the termination section of Cedar Networks GmbH state?,CTR-003,TERMINATION,CTR-003::TERMINATION,Supplier has 20 days to cure a material breach after receiving written notice.
+Q21,What does the term section of Delta Support Services state?,CTR-004,TERM,CTR-004::TERM,The term is 18 months and renews automatically for 6 months unless Customer gives 30 days' notice.
+Q22,What does the fees section of Delta Support Services state?,CTR-004,FEES,CTR-004::FEES,"Monthly fixed fee EUR 6,500. Pricing is fixed during the initial term."
+Q23,What does the security section of Delta Support Services state?,CTR-004,SECURITY,CTR-004::SECURITY,Supplier must inform Customer within 24 hours of confirming a personal-data breach.
+Q24,What does the term section of Evergreen AI Solutions state?,CTR-005,TERM,CTR-005::TERM,The initial term is 12 months; extension requires written approval by both parties.
+Q25,What does the service level section of Evergreen AI Solutions state?,CTR-005,SERVICE LEVEL,CTR-005::SERVICE_LEVEL,Availability target 99.00% monthly. No service-credit remedy is stated.
