@@ -1,12 +1,16 @@
 # Albert School · LLM Fundamentals · P2–P4
 
+**Authors:** Anna Spira · Titouan Perron ([@Titouanperron](https://github.com/Titouanperron))
+
+> Résultats live = run local Ollama (qwen2.5:3b, nomic-embed-text, gemma3:1b) du 2026-12-10 ; l'essai OpenAI a échoué (HTTP 429 crédits épuisés).
+
 Python 3.13.15 and Pydantic 2.13.5 were used for the offline evidence. The dataset is synthetic. P4 uses the integrated CTR contract set for evaluation and a standalone fixture corpus for its simulation.
 
 | Lab | Report | Primary evidence |
 |---|---|---|
-| P2 | [Technical report](reports/PA2_TECHNICAL_REPORT_R1B.md) | [25 offline rows](outputs/pa2_r1b_offline.jsonl), [three demos](outputs/pa2_r1b_demo_evidence.json) |
-| P3 | [Architecture and reflection](reports/PA3_ARCHITECTURE_AND_REFLECTION.md) | [Canonical output](outputs/pa3_answers.jsonl), [retrieval comparison](outputs/retrieval_comparison.csv) |
-| P4 | [Deployment decision](reports/deployment_recommendation.md) | [Evaluation](outputs/pa4_evaluation.csv), [evidence audit](outputs/p4_evidence.csv), [failure cases](reports/five_case_failure_analysis.md), [judge protocol](reports/judge_protocol.md), [calibration](outputs/judge_calibration.csv), [cost and latency](outputs/cost_latency.csv), [cache](reports/cache_test.md), [injection checks](reports/injection_log.md) |
+| P2 | [Technical report](reports/PA2_TECHNICAL_REPORT_R1B.md) | **Live (Ollama):** [25 extraction rows](outputs/ollama/pa2_ollama.jsonl), [run summary](outputs/ollama/summary.json) · *Offline, pas un résultat LLM:* [25 offline rows](outputs/pa2_r1b_offline.jsonl), [three demos](outputs/pa2_r1b_demo_evidence.json) |
+| P3 | [Architecture and reflection](reports/PA3_ARCHITECTURE_AND_REFLECTION.md) | **Live (Ollama):** [variant A](outputs/ollama/pa3_live_A.jsonl), [variant B](outputs/ollama/pa3_live_B.jsonl), [variant C](outputs/ollama/pa3_live_C.jsonl), [retrieval comparison](outputs/ollama/retrieval_comparison.csv), [run summary](outputs/ollama/summary.json) · *Offline, pas un résultat LLM:* [canonical offline output](outputs/pa3_answers.jsonl), [offline retrieval comparison](outputs/retrieval_comparison.csv) |
+| P4 | [Deployment decision](reports/deployment_recommendation.md) | **Live (Ollama):** [evaluation](outputs/ollama/pa4_evaluation.csv), [claim audit](outputs/ollama/claim_audit.csv), [judge calibration](outputs/ollama/judge_calibration_live.csv), [cost and latency](outputs/ollama/cost_latency.csv), [run summary](outputs/ollama/summary.json) · [failure cases](reports/five_case_failure_analysis.md), [judge protocol](reports/judge_protocol.md), [cache](reports/cache_test.md), [injection checks](reports/injection_log.md) · *Offline, pas un résultat LLM:* [offline evaluation](outputs/pa4_evaluation.csv), [evidence audit](outputs/p4_evidence.csv), [calibration](outputs/judge_calibration.csv), [cost and latency](outputs/cost_latency.csv) |
 
 ## Reproduce the offline evidence
 
